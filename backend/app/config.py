@@ -23,7 +23,13 @@ class Settings(BaseSettings):
 
     # Mapping: heuristic (offline, deterministic), llm (Claude only), hybrid (both, merged)
     mapper_mode: Literal["heuristic", "llm", "hybrid"] = "hybrid"
+    # Who answers in llm/hybrid mode: Claude (default) or a local model served by Ollama (free, offline).
+    llm_provider: Literal["anthropic", "ollama"] = "anthropic"
     llm_model: str = "claude-opus-5-5"
+    ollama_base_url: str = "http://127.0.0.1:11434"
+    ollama_model: str = "qwen2.5:3b-instruct"
+    ollama_num_ctx: int = 8192
+    ollama_timeout: float = 1800.0
     llm_effort: Literal["low", "medium", "high", "xhigh", "max"] = "medium"
     llm_refusal_fallback: bool = True
     review_confidence_threshold: float = 0.75

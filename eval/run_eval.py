@@ -344,7 +344,8 @@ def run_drift(mode: str) -> dict[str, Any]:
 
 def to_markdown(report: dict[str, Any]) -> str:
     lines = [f"# Evaluation report - {report['generated_at'][:19]}Z", "",
-             f"Modes: {', '.join(report['modes'])}. Scenarios generated with fixed seeds (see eval/scenarios).", "",
+             f"Modes: {', '.join(report['modes'])}" + (f" (model: {report['model']})" if report.get("model") else "")
+             + ". Scenarios generated with fixed seeds (see eval/scenarios).", "",
              "## Summary", "",
              "| Scenario | Mode | Mapping accuracy | Flagged for review | Silent errors | Validation coverage | "
              "Coverage after reprocess | Correction rate | Left: manual / cascade | Decisions | Est. reviewer min | Wall clock (s) |",
@@ -402,11 +403,15 @@ def main() -> None:
     ap.add_argument("--no-drift", action="store_true")
     ap.add_argument("--quick", action="store_true", help="single scenario smoke run (CI)")
     ap.add_argument("--archive", action="store_true", help="also keep a timestamped copy of the report")
+    ap.add_argument("--name", default="latest", help="report file name in eval/reports (default: latest)")
     args = ap.parse_args()
     modes = [m.strip() for m in args.modes.split(",") if m.strip()]
     scenarios = ["baseline"] if args.quick else [s.strip() for s in args.scenarios.split(",") if s.strip()]
 
-    report: dict[str, Any] = {"generated_at": datetime.now(UTC).isoformat(), "modes": modes, "scenarios": [], "drift": []}
+    from app.mapping.llm import model_id
+
+    report: dict[str, Any] = {"generated_at": datetime.now(UTC).isoformat(), "modes": modes, "scenarios": [], "drift": [],
+                              "model": model_id() if any(m != "heuristic" for m in modes) else None}
     for mode in modes:
         for name in scenarios:
             print(f"[{mode}] {name} ...", flush=True)
@@ -415,6 +420,9 @@ def main() -> None:
             print(f"    mapping {m['accuracy']:.1%} (silent errors {m['silent_errors']}), coverage "
                   f"{r['validation']['coverage']:.1%}, correction {r['correction']['correction_rate']:.1%}, "
                   f"{r['onboarding']['wall_clock_s']} s", flush=True)
+            for src, p in r["mapping"]["by_source"].items():
+                if p.get("fallback_reason"):
+                    print(f"    ! {src}: model not used ({p['fallback_reason']})", flush=True)
             report["scenarios"].append(r)
         if not args.no_drift and not args.quick:
             print(f"[{mode}] drift ...", flush=True)
@@ -425,11 +433,11 @@ def main() -> None:
     REPORTS.mkdir(parents=True, exist_ok=True)
     if not args.quick:
         stamp = datetime.now(UTC).strftime("%Y%m%d-%H%M%S")
-        (REPORTS / "latest.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
-        (REPORTS / "latest.md").write_text(to_markdown(report), encoding="utf-8")
+        (REPORTS / f"{args.name}.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+        (REPORTS / f"{args.name}.md").write_text(to_markdown(report), encoding="utf-8")
         if args.archive:
             (REPORTS / f"{stamp}-{'-'.join(modes)}.md").write_text(to_markdown(report), encoding="utf-8")
-        print(f"report -> {REPORTS / 'latest.md'}")
+        print(f"report -> {REPORTS / (args.name + '.md')}")
     else:
         ok = all(r["validation"]["coverage"] >= 0.9 and r["mapping"]["total"]["accuracy"] >= 0.9 for r in report["scenarios"])
         print("smoke OK" if ok else "smoke FAILED")

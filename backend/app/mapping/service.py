@@ -9,7 +9,7 @@ from sqlalchemy.orm import Session
 from app.catalog import EntityDef
 from app.config import get_settings
 from app.mapping import heuristic
-from app.mapping.llm import LlmMappingProposal, LlmUnavailable, cache_key, call_model
+from app.mapping.llm import LlmMappingProposal, LlmUnavailable, cache_key, call_model, model_id
 from app.mapping.merge import llm_fields, merge
 from app.models import LlmCache
 
@@ -26,7 +26,7 @@ def propose_mapping(session: Session, source: str, entity: EntityDef, profile: d
     if mode == "heuristic":
         return h_fields, meta
 
-    key = cache_key(source, fp_hash, entity, settings.llm_model)
+    key = cache_key(source, fp_hash, entity, model_id())
     cached = session.get(LlmCache, key)
     try:
         if cached:

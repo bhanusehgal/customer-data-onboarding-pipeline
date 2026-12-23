@@ -118,11 +118,13 @@ def cache_key(source: str, fp_hash: str, entity: EntityDef, model: str) -> str:
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-# ------------------------------------------------------------------ call
-def call_model(source: str, profile: dict[str, Any], entity: EntityDef) -> tuple[LlmMappingProposal, dict[str, Any]]:
-    import anthropic
+def model_id() -> str:
+    """The configured model, qualified by provider (part of the cache key and the report)."""
+    s = get_settings()
+    return f"ollama:{s.ollama_model}" if s.llm_provider == "ollama" else s.llm_model
 
-    settings = get_settings()
+
+def user_message(source: str, profile: dict[str, Any], entity: EntityDef) -> str:
     user_payload = {
         "source_system": source,
         "canonical_entity": entity_for_prompt(entity),
@@ -134,6 +136,28 @@ def call_model(source: str, profile: dict[str, Any], entity: EntityDef) -> tuple
         "record_count": profile["record_count"],
         "columns": masked_profile(profile),
     }
+    return "Propose the column mapping for this delivery.\n\n" + json.dumps(user_payload, indent=1, default=str)
+
+
+def _record(source: str, meta: dict[str, Any], cost: float) -> None:
+    metrics.LLM_LATENCY.observe(meta["latency_s"])
+    metrics.LLM_TOKENS.labels("input").inc(meta["input_tokens"])
+    metrics.LLM_TOKENS.labels("output").inc(meta["output_tokens"])
+    metrics.LLM_COST.inc(cost)
+    log.info("llm_mapping_proposed", source=source, **meta)
+
+
+# ------------------------------------------------------------------ call
+def call_model(source: str, profile: dict[str, Any], entity: EntityDef) -> tuple[LlmMappingProposal, dict[str, Any]]:
+    if get_settings().llm_provider == "ollama":
+        return call_ollama(source, profile, entity)
+    return call_claude(source, profile, entity)
+
+
+def call_claude(source: str, profile: dict[str, Any], entity: EntityDef) -> tuple[LlmMappingProposal, dict[str, Any]]:
+    import anthropic
+
+    settings = get_settings()
     try:
         client = anthropic.Anthropic(timeout=180.0, max_retries=2)
         started = time.perf_counter()
@@ -144,8 +168,7 @@ def call_model(source: str, profile: dict[str, Any], entity: EntityDef) -> tuple
             model=settings.llm_model,
             max_tokens=16000,
             system=SYSTEM_PROMPT,
-            messages=[{"role": "user", "content": "Propose the column mapping for this delivery.\n\n"
-                       + json.dumps(user_payload, indent=1, default=str)}],
+            messages=[{"role": "user", "content": user_message(source, profile, entity)}],
             output_format=LlmMappingProposal,
             output_config={"effort": settings.llm_effort},
             **kwargs,
@@ -172,9 +195,40 @@ def call_model(source: str, profile: dict[str, Any], entity: EntityDef) -> tuple
     cost = (usage.input_tokens * in_price + usage.output_tokens * out_price) / 1_000_000
     meta = {"model": response.model, "input_tokens": usage.input_tokens, "output_tokens": usage.output_tokens,
             "latency_s": round(elapsed, 2), "est_cost_usd": round(cost, 4), "prompt_version": PROMPT_VERSION}
-    metrics.LLM_LATENCY.observe(elapsed)
-    metrics.LLM_TOKENS.labels("input").inc(usage.input_tokens)
-    metrics.LLM_TOKENS.labels("output").inc(usage.output_tokens)
-    metrics.LLM_COST.inc(cost)
-    log.info("llm_mapping_proposed", source=source, **meta)
+    _record(source, meta, cost)
     return response.parsed_output, meta
+
+
+def call_ollama(source: str, profile: dict[str, Any], entity: EntityDef) -> tuple[LlmMappingProposal, dict[str, Any]]:
+    """A local model served by Ollama, constrained to the same JSON schema. Free and offline; quality
+    depends heavily on the model, and the same validation and review apply to its output."""
+    import httpx
+
+    settings = get_settings()
+    body = {
+        "model": settings.ollama_model,
+        "stream": False,
+        "format": LlmMappingProposal.model_json_schema(),
+        "options": {"temperature": 0, "num_ctx": settings.ollama_num_ctx},
+        "messages": [{"role": "system", "content": SYSTEM_PROMPT},
+                     {"role": "user", "content": user_message(source, profile, entity)}],
+    }
+    started = time.perf_counter()
+    try:
+        r = httpx.post(f"{settings.ollama_base_url.rstrip('/')}/api/chat", json=body, timeout=settings.ollama_timeout)
+        r.raise_for_status()
+        data = r.json()
+    except httpx.HTTPStatusError as exc:
+        raise LlmUnavailable(f"Ollama error {exc.response.status_code}: {exc.response.text[:200]}") from exc
+    except httpx.HTTPError as exc:
+        raise LlmUnavailable(f"Could not reach Ollama at {settings.ollama_base_url}") from exc
+    elapsed = time.perf_counter() - started
+    try:
+        proposal = LlmMappingProposal.model_validate_json(data["message"]["content"])
+    except (KeyError, ValueError) as exc:
+        raise LlmUnavailable(f"Ollama returned output that doesn't match the schema: {exc}") from exc
+    meta = {"model": f"ollama:{settings.ollama_model}", "input_tokens": data.get("prompt_eval_count", 0),
+            "output_tokens": data.get("eval_count", 0), "latency_s": round(elapsed, 2), "est_cost_usd": 0.0,
+            "prompt_version": PROMPT_VERSION}
+    _record(source, meta, 0.0)
+    return proposal, meta
