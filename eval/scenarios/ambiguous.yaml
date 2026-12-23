@@ -1,0 +1,48 @@
+name: ambiguous
+description: >
+  Decoy columns that look like real targets: two email columns, two date columns,
+  a parent-account ID, a tax amount next to the total, and an "amount" column that
+  is secretly in cents (a unit trap). Tests whether uncertain mappings are flagged
+  rather than silently guessed.
+seed: 1234
+sources:
+  crm:
+    format: csv
+    headers:
+      source_customer_id: "Account ID"
+      legal_name: "Account"
+      email: "Contact Email"
+      phone: "Main Phone"
+      country: "Country"
+      industry: "Industry"
+      created_at: "Created On"
+      status: "Status"
+    extras: {"Billing Email": email, "Last Modified": date, "Parent Account ID": account_id}
+    options: {id_format: "ACC-{n:05d}", date_format: "%Y-%m-%d", alt_date_format: "%d.%m.%Y", status_style: words, country_style: codes}
+  billing:
+    format: json
+    headers:
+      invoice_id: "invoice_ref"
+      customer_ref: "account"
+      amount_cents: "amount"
+      currency: "currency"
+      issued_at: "date"
+      due_at: "payment_due_date"
+      status: "status"
+    extras: {"amount_tax": tax_amount, "created": date}
+    options: {customer_ref_format: "ACC-{n:05d}", amount_style: minor_int, issued_style: iso, due_style: iso}
+  support:
+    format: xlsx
+    headers:
+      ticket_id: "id"
+      customer_ref: "email"
+      opened_at: "created"
+      closed_at: "resolved"
+      priority: "priority"
+      category: "type"
+      status: "state"
+    extras: {"updated": date}
+    options: {priority_style: words, banner: false}
+expected_transforms:
+  billing:
+    amount: {name: to_cents, args: {unit: minor}}

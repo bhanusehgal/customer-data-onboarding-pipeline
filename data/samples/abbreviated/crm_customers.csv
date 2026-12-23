@@ -1,0 +1,64 @@
+cid,nm,eml,ph,cc,ind,crt_dt,sts,own,rmk
+C0001,Cyberdyne GmbH,billing@cyberdynegmbh.com,(249) 274-9779,Narnia,Retail,2022-08-26,A,Sofia Nguyen,renewal Q3
+C0002,Ollivander BV,billing@ollivanderbv.com,(288) 644-7851,Narnia,Retail,2019-03-18,A,Lucas Khan,see SF case
+C0003,Monarch Inc,,4288452013,SG,Insurance,2019-09-11,A,Tom Garcia,see SF case
+C0004,Globex BV,billing@globexbv.com,+16293479858,DE,Retail,2020-08-16,A,Jane Nguyen,VIP
+C0005,Bluth GmbH,billing@bluthgmbh.com,+17848544078,GB,Manufacturing,2022-04-06,A,Fatima Patel,call before invoicing
+C0006,Initech Partners,billing@initechpartners.com,4107089711,US,Insurance,2022-06-21,C,Maria Doe,see SF case
+C0007,Nakatomi SA,billing@nakatomisa.com,(454) 384-4999,NL,Retail,2020-09-05,A,Chloe Rossi,call before invoicing
+C0008,Pied Piper Group,billing@piedpipergroup.com,+18232742934,AU,Insurance,2020-08-12,A,Anna Khan,migrated 2022
+C0009,Stark SA,billing@starksa.com,8842796140,CA,Manufacturing,2019-03-22,A,Anna Wei,migrated 2022
+C0010,Pied Piper Partners,billing@piedpiperpartners.com,+12954768767,AU,Retail,2019-05-21,A,Jane Sato,call before invoicing
+C0011,Tyrell Partners,billing@tyrellpartners.com,9335956685,AU,Fintech,2020-08-05,P,Omar Garcia,migrated 2022
+C0012,Wayne Partners,billing@waynepartners.com,+12604235709,GB,Healthcare,2021-10-08,A,Anna Haddad,see SF case
+C0013,Gringotts SA,billing@gringottssa.com,+16596115552,GB,Healthcare,2019-12-07,C,Tom Nguyen,
+C0014,Soylent Corp,billing@soylentcorp.com,(589) 436-3472,NL,Retail,2022-10-30,A,Fatima Garcia,migrated 2022
+C0015,Virtucon Ltd,billing@virtuconltd.com,(803) 386-5304,US,SaaS,24/09/2021,A,Li Silva,
+C0016,Black Mesa Group,billing@blackmesagroup.com,+15263289445,SG,Fintech,25/03/2022,A,Kenji Doe,see SF case
+C0017,Sterling BV,billing at sterlingbv.com,6086032696,CA,Energy,2021-03-26,A,Raj Haddad,
+C0018,Hooli LLC,billing@hoolillc.com,(366) 312-6571,FR,Fintech,2021-06-21,A,Fatima Martin,renewal Q3
+C0019,Stark BV,billing@starkbv.com,+18282262152,GB,Logistics,2021-01-14,A,Li Rossi,call before invoicing
+C0020,Blue Sun Holdings,billing@bluesunholdings.com,+15726853012,NL,Retail,2022-05-18,C,Tom Sato,call before invoicing
+C0021,Pied Piper SA,billing@piedpipersa.com,(347) 304-6613,ES,SaaS,2019-06-25,A,Li Berg,
+C0022,Wayne BV,billing@waynebv.com,(740) 570-3401,US,Fintech,2020-02-25,C,Maria Patel,
+C0023,Blue Sun LLC,billing@bluesunllc.com,+15753716827,ES,Logistics,2021-11-27,A,Maria Doe,VIP
+C0024,Cyberdyne Ltd,billing@cyberdyneltd.com,(976) 399-4922,SG,Insurance,2023-07-20,A,Maria Wei,
+C0025,Hooli BV,billing@hoolibv.com,9482291457,AU,SaaS,2020-12-29,A,Chloe Martin,call before invoicing
+C0026,Duff Partners,billing@duffpartners.com,+19405576974,NL,Retail,2021-07-04,A,Tom Silva,migrated 2022
+C0027,Pied Piper Ltd,billing@piedpiperltd.com,6948391031,NL,Energy,2020-02-23,P,Sofia Patel,see SF case
+C0028,Sterling LLC,billing@sterlingllc.com,9289684265,GB,Energy,2021-03-06,C,Tom Martin,see SF case
+C0029,Sterling Group,billing@sterlinggroup.com,(939) 605-8588,GB,Insurance,2023-06-29,A,Fatima Wei,see SF case
+C0030,Gekko GmbH,billing@gekkogmbh.com,2283548624,DE,Healthcare,2019-09-18,A,Tom Garcia,
+C0031,Black Mesa GmbH,,9438652683,US,Healthcare,2019-01-30,A,Sofia Khan,see SF case
+C0032,Bluth Ltd,billing@bluthltd.com,4174999211,US,Logistics,2020-05-30,C,Kenji Garcia,call before invoicing
+C0033,Soylent BV,billing@soylentbv.com,(334) 262-6796,CA,Energy,2023-09-05,A,Lucas Silva,
+C0034,Monarch BV,billing@monarchbv.com,(355) 736-9364,DE,Fintech,2021-12-25,C,Li Rossi,
+C0035,Massive Dynamic Inc,billing@massivedynamicinc.com,3446842971,DE,Fintech,2019-12-19,A,Omar Khan,VIP
+C0036,Aperture BV,billing@aperturebv.com,3087731930,AU,Logistics,2023-05-26,A,Li Berg,
+C0037,Prestige LLC,billing@prestigellc.com,+17752282038,IN,Energy,2021-07-15,A,Fatima Rossi,see SF case
+C0038,Massive Dynamic BV,billing@massivedynamicbv.com,(483) 663-9325,FR,Energy,2022-11-19,A,Tom Nguyen,migrated 2022
+C0039,Duff BV,billing@duffbv.com,+14076583246,ES,Insurance,2022-02-19,A,Tom Rossi,
+C0040,Cyberdyne LLC,billing@cyberdynellc.com,2744175960,FR,Retail,2021-05-27,C,Kenji Haddad,migrated 2022
+C0041,Duff Group,billing@duffgroup.com,(340) 678-4597,DE,Retail,2020-06-02,A,Chloe Doe,migrated 2022
+C0042,Wayne Ltd,billing@wayneltd.com,+16417277616,DE,Manufacturing,2022-12-17,A,Maria Nguyen,renewal Q3
+C0043,Gekko Group,billing@gekkogroup.com,+17676698216,US,Fintech,2020-11-23,A,Chloe Doe,
+C0044,Massive Dynamic Holdings,billing at massivedynamicholdings.com,+13154342716,IN,Retail,2019-05-12,A,Tom Haddad,migrated 2022
+C0045,Krusty GmbH,billing@krustygmbh.com,+13326325237,ES,Insurance,2023-03-28,A,Li Haddad,
+C0046,Initech Holdings,billing@initechholdings.com,(904) 387-7968,US,Retail,2023-06-26,A,Omar Khan,
+C0047,Sterling Holdings,billing@sterlingholdings.com,+14272685332,GB,Retail,2022-05-30,A,Li Garcia,
+C0048,Black Mesa Corp,billing@blackmesacorp.com,(332) 244-9632,ES,Logistics,14/06/2022,P,Anna Haddad,VIP
+C0049,Soylent Inc,billing@soylentinc.com,5198435997,DE,Logistics,2020-02-18,A,Jane Martin,migrated 2022
+C0050,Virtucon GmbH,billing@virtucongmbh.com,+12184561605,ES,Fintech,2020-12-11,A,Li Wei,call before invoicing
+C0051,Black Mesa Ltd,billing@blackmesaltd.com,4516572741,IN,Insurance,2021-08-30,A,Tom Silva,migrated 2022
+C0052,Bluth Corp,billing@bluthcorp.com,(904) 420-4761,IN,Manufacturing,2031-05-04,A,Raj Silva,call before invoicing
+C0053,Gringotts Group,billing@gringottsgroup.com,(332) 214-2158,US,SaaS,2023-09-11,A,Sofia Patel,
+C0054,Initech Corp,billing@initechcorp.com,4888134968,IN,SaaS,2022-10-05,A,Kenji Berg,VIP
+C0055,Wayne Holdings,billing@wayneholdings.com,4695726389,AU,Manufacturing,2019-01-08,A,Kenji Patel,call before invoicing
+C0056,Hooli Group,billing@hooligroup.com,5435902374,DE,Energy,2019-01-03,A,Omar Silva,see SF case
+C0057,Hooli Ltd,billing@hooliltd.com,2052935328,IN,Retail,2023-05-09,A,Lucas Doe,see SF case
+C0058,Globex Corp,billing@globexcorp.com,(511) 844-4814,US,Retail,2020-09-05,A,Anna Rossi,VIP
+C0059,Dunder GmbH,,9825339096,SG,Healthcare,2021-03-08,A,Anna Rossi,VIP
+C0060,Blue Sun GmbH,billing@bluesungmbh.com,+19327258032,US,Healthcare,2023-08-17,P,Lucas Doe,
+C0010,Pied Piper Partners,billing@piedpiperpartners.com,+12954768767,AU,Retail,2019-05-21,A,Jane Sato,call before invoicing
+C0036,Aperture BV,billing@aperturebv.com,3087731930,AU,Logistics,2023-05-26,A,Li Berg,
+C0046,Initech Holdings (old),billing@initechholdings.com,(904) 387-7968,US,Retail,2023-06-26,A,Omar Khan,

@@ -1,0 +1,2126 @@
+[
+ {
+  "id": "INV-10001",
+  "customer": {
+   "ref": "1"
+  },
+  "amt": "16,407.22",
+  "ccy": "USD",
+  "inv_dt": 1744934400,
+  "due": "2025-05-18",
+  "state": "paid",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10002",
+  "customer": {
+   "ref": "1"
+  },
+  "amt": "22,956.44",
+  "ccy": "USD",
+  "inv_dt": 1743292800,
+  "due": "2025-05-14",
+  "state": "void",
+  "memo": ""
+ },
+ {
+  "id": "INV-10003",
+  "customer": {
+   "ref": "1"
+  },
+  "amt": "9,253.21",
+  "ccy": "usd",
+  "inv_dt": 1721433600,
+  "due": "2024-08-19",
+  "state": "Settled",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10004",
+  "customer": {
+   "ref": "2"
+  },
+  "amt": "14,148.29",
+  "ccy": "GBP",
+  "inv_dt": 1686009600,
+  "due": "2023-07-21",
+  "state": "Outstanding",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10005",
+  "customer": {
+   "ref": "2"
+  },
+  "amt": "6,972.47",
+  "ccy": "gbp",
+  "inv_dt": 1687392000,
+  "due": "2023-07-22",
+  "state": "overdue",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10006",
+  "customer": {
+   "ref": "3"
+  },
+  "amt": "1,181.05",
+  "ccy": "INR",
+  "inv_dt": 1629504000,
+  "due": "2021-09-20",
+  "state": "Settled",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10007",
+  "customer": {
+   "ref": "3"
+  },
+  "amt": "1,186.74",
+  "ccy": "inr",
+  "inv_dt": 1640908800,
+  "due": "2022-01-15",
+  "state": "OPEN",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10008",
+  "customer": {
+   "ref": "3"
+  },
+  "amt": "19,415.03",
+  "ccy": "inr",
+  "inv_dt": 1594252800,
+  "due": "2020-07-24",
+  "state": "PAID",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10009",
+  "customer": {
+   "ref": "3"
+  },
+  "amt": "13,780.16",
+  "ccy": "inr",
+  "inv_dt": 1615852800,
+  "due": "2021-03-31",
+  "state": "Settled",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10010",
+  "customer": {
+   "ref": "4"
+  },
+  "amt": "15,951.70",
+  "ccy": "eur",
+  "inv_dt": 1737936000,
+  "due": "2025-02-26",
+  "state": "OPEN",
+  "memo": ""
+ },
+ {
+  "id": "INV-10011",
+  "customer": {
+   "ref": "4"
+  },
+  "amt": "17,731.71",
+  "ccy": "eur",
+  "inv_dt": 1744156800,
+  "due": "2025-05-09",
+  "state": "Outstanding",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10012",
+  "customer": {
+   "ref": "4"
+  },
+  "amt": "862.99",
+  "ccy": "EUR",
+  "inv_dt": 1712188800,
+  "due": "2024-05-19",
+  "state": "Settled",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10013",
+  "customer": {
+   "ref": "5"
+  },
+  "amt": "2,928.06",
+  "ccy": "cad",
+  "inv_dt": 1584057600,
+  "due": "2020-04-27",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10014",
+  "customer": {
+   "ref": "5"
+  },
+  "amt": "10,421.81",
+  "ccy": "cad",
+  "inv_dt": 1566950400,
+  "due": "2019-09-12",
+  "state": "OPEN",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10015",
+  "customer": {
+   "ref": "5"
+  },
+  "amt": "6,441.37",
+  "ccy": "CAD",
+  "inv_dt": 1619222400,
+  "due": "2021-05-09",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10016",
+  "customer": {
+   "ref": "6"
+  },
+  "amt": "23,704.59",
+  "ccy": "GBP",
+  "inv_dt": 1654905600,
+  "due": "2022-06-26",
+  "state": "Settled",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10017",
+  "customer": {
+   "ref": "6"
+  },
+  "amt": "15,522.58",
+  "ccy": "GBP",
+  "inv_dt": 1667433600,
+  "due": "2022-11-18",
+  "state": "OPEN",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10018",
+  "customer": {
+   "ref": "6"
+  },
+  "amt": "4,853.85",
+  "ccy": "gbp",
+  "inv_dt": 1710892800,
+  "due": "2024-04-04",
+  "state": "Past Due",
+  "memo": ""
+ },
+ {
+  "id": "INV-10019",
+  "customer": {
+   "ref": "6"
+  },
+  "amt": "24,321.79",
+  "ccy": "gbp",
+  "inv_dt": 1654300800,
+  "due": "2022-06-19",
+  "state": "overdue",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10020",
+  "customer": {
+   "ref": "7"
+  },
+  "amt": "15,791.51",
+  "ccy": "EUR",
+  "inv_dt": 1621123200,
+  "due": "2021-06-15",
+  "state": "overdue",
+  "memo": ""
+ },
+ {
+  "id": "INV-10021",
+  "customer": {
+   "ref": "7"
+  },
+  "amt": "3,237.52",
+  "ccy": "EUR",
+  "inv_dt": 1578787200,
+  "due": "2020-02-26",
+  "state": "Outstanding",
+  "memo": ""
+ },
+ {
+  "id": "INV-10022",
+  "customer": {
+   "ref": "7"
+  },
+  "amt": "10,235.84",
+  "ccy": "EUR",
+  "inv_dt": 1616716800,
+  "due": "2021-04-10",
+  "state": "OPEN",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10023",
+  "customer": {
+   "ref": "7"
+  },
+  "amt": "5,127.41",
+  "ccy": "EUR",
+  "inv_dt": 1587859200,
+  "due": "2020-06-10",
+  "state": "Outstanding",
+  "memo": ""
+ },
+ {
+  "id": "INV-10024",
+  "customer": {
+   "ref": "8"
+  },
+  "amt": "18,017.47",
+  "ccy": "EUR",
+  "inv_dt": 1631318400,
+  "due": "2021-10-26",
+  "state": "paid",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10025",
+  "customer": {
+   "ref": "8"
+  },
+  "amt": "14,362.27",
+  "ccy": "eur",
+  "inv_dt": 1628985600,
+  "due": "2021-08-30",
+  "state": "Outstanding",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10026",
+  "customer": {
+   "ref": "8"
+  },
+  "amt": "20,610.54",
+  "ccy": "eur",
+  "inv_dt": 1656979200,
+  "due": "2022-07-20",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10027",
+  "customer": {
+   "ref": "9"
+  },
+  "amt": "19,332.86",
+  "ccy": "cad",
+  "inv_dt": 1651017600,
+  "due": "2022-06-11",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10028",
+  "customer": {
+   "ref": "9"
+  },
+  "amt": "21,933.64",
+  "ccy": "cad",
+  "inv_dt": 1610409600,
+  "due": "2021-02-26",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10029",
+  "customer": {
+   "ref": "9028"
+  },
+  "amt": "22,622.60",
+  "ccy": "cad",
+  "inv_dt": 1666310400,
+  "due": "2022-11-20",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10030",
+  "customer": {
+   "ref": "10"
+  },
+  "amt": "11,307.32",
+  "ccy": "eur",
+  "inv_dt": 1670457600,
+  "due": "2023-01-07",
+  "state": "void",
+  "memo": ""
+ },
+ {
+  "id": "INV-10031",
+  "customer": {
+   "ref": "10"
+  },
+  "amt": "3,684.90",
+  "ccy": "eur",
+  "inv_dt": 1691539200,
+  "due": "2023-09-08",
+  "state": "void",
+  "memo": ""
+ },
+ {
+  "id": "INV-10032",
+  "customer": {
+   "ref": "10"
+  },
+  "amt": "19,541.28",
+  "ccy": "eur",
+  "inv_dt": 1639612800,
+  "due": "2022-01-30",
+  "state": "OPEN",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10033",
+  "customer": {
+   "ref": "10"
+  },
+  "amt": "14,159.49",
+  "ccy": "eur",
+  "inv_dt": 1651622400,
+  "due": "2022-05-19",
+  "state": "paid",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10034",
+  "customer": {
+   "ref": "11"
+  },
+  "amt": "20,499.32",
+  "ccy": "eur",
+  "inv_dt": 1610064000,
+  "due": "2021-01-23",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10035",
+  "customer": {
+   "ref": "11"
+  },
+  "amt": "14,324.84",
+  "ccy": "EUR",
+  "inv_dt": 1616803200,
+  "due": "2021-04-26",
+  "state": "void",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10036",
+  "customer": {
+   "ref": "11"
+  },
+  "amt": "11,637.54",
+  "ccy": "eur",
+  "inv_dt": 1656028800,
+  "due": "2022-08-08",
+  "state": "Settled",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10037",
+  "customer": {
+   "ref": "12"
+  },
+  "amt": "-10,173.20",
+  "ccy": "CAD",
+  "inv_dt": 1618704000,
+  "due": "2021-06-02",
+  "state": "paid",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10038",
+  "customer": {
+   "ref": "12"
+  },
+  "amt": "10,129.91",
+  "ccy": "CAD",
+  "inv_dt": 1660262400,
+  "due": "2022-09-26",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10039",
+  "customer": {
+   "ref": "13"
+  },
+  "amt": "18,847.80",
+  "ccy": "EUR",
+  "inv_dt": 1701561600,
+  "due": "2023-12-18",
+  "state": "PAID",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10040",
+  "customer": {
+   "ref": "13"
+  },
+  "amt": "17,011.81",
+  "ccy": "eur",
+  "inv_dt": 1677715200,
+  "due": "2023-04-16",
+  "state": "Settled",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10041",
+  "customer": {
+   "ref": "13"
+  },
+  "amt": "24,442.20",
+  "ccy": "EUR",
+  "inv_dt": 1716854400,
+  "due": "2024-06-27",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10042",
+  "customer": {
+   "ref": "13"
+  },
+  "amt": "14,468.23",
+  "ccy": "EUR",
+  "inv_dt": 1705104000,
+  "due": "2024-02-12",
+  "state": "overdue",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10043",
+  "customer": {
+   "ref": "14"
+  },
+  "amt": "14,806.00",
+  "ccy": "EUR",
+  "inv_dt": 1674259200,
+  "due": "2023-03-07",
+  "state": "PAID",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10044",
+  "customer": {
+   "ref": "14"
+  },
+  "amt": "10,594.63",
+  "ccy": "EUR",
+  "inv_dt": 1672099200,
+  "due": "2023-01-11",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10045",
+  "customer": {
+   "ref": "14"
+  },
+  "amt": "13,285.04",
+  "ccy": "eur",
+  "inv_dt": 1662076800,
+  "due": "2022-09-17",
+  "state": "Outstanding",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10046",
+  "customer": {
+   "ref": "14"
+  },
+  "amt": "7,815.74",
+  "ccy": "eur",
+  "inv_dt": 1712448000,
+  "due": "2024-04-22",
+  "state": "PAID",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10047",
+  "customer": {
+   "ref": "15"
+  },
+  "amt": "24,779.06",
+  "ccy": "cad",
+  "inv_dt": 1599523200,
+  "due": "2020-10-23",
+  "state": "PAID",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10048",
+  "customer": {
+   "ref": "15"
+  },
+  "amt": "8,191.88",
+  "ccy": "cad",
+  "inv_dt": 1583884800,
+  "due": "2020-04-10",
+  "state": "PAID",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10049",
+  "customer": {
+   "ref": "15"
+  },
+  "amt": "N/A",
+  "ccy": "CAD",
+  "inv_dt": 1590883200,
+  "due": "2020-06-15",
+  "state": "Outstanding",
+  "memo": ""
+ },
+ {
+  "id": "INV-10050",
+  "customer": {
+   "ref": "16"
+  },
+  "amt": "1,959.06",
+  "ccy": "dollars",
+  "inv_dt": 1679097600,
+  "due": "2023-04-02",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10051",
+  "customer": {
+   "ref": "16"
+  },
+  "amt": "5,346.54",
+  "ccy": "INR",
+  "inv_dt": 1716595200,
+  "due": "2024-07-09",
+  "state": "void",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10052",
+  "customer": {
+   "ref": "17"
+  },
+  "amt": "564.44",
+  "ccy": "sgd",
+  "inv_dt": 1613520000,
+  "due": "2021-04-03",
+  "state": "paid",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10053",
+  "customer": {
+   "ref": "17"
+  },
+  "amt": "18,524.60",
+  "ccy": "SGD",
+  "inv_dt": 1646784000,
+  "due": "2022-04-08",
+  "state": "paid",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10054",
+  "customer": {
+   "ref": "17"
+  },
+  "amt": "10,639.71",
+  "ccy": "sgd",
+  "inv_dt": 1608940800,
+  "due": "2021-01-25",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10055",
+  "customer": {
+   "ref": "9054"
+  },
+  "amt": "20,675.34",
+  "ccy": "gbp",
+  "inv_dt": 1597708800,
+  "due": "2020-09-02",
+  "state": "paid",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10056",
+  "customer": {
+   "ref": "18"
+  },
+  "amt": "2,298.52",
+  "ccy": "GBP",
+  "inv_dt": 1622937600,
+  "due": "2021-06-21",
+  "state": "PAID",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10057",
+  "customer": {
+   "ref": "19"
+  },
+  "amt": "3,622.74",
+  "ccy": "eur",
+  "inv_dt": 1667347200,
+  "due": "2022-11-17",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10058",
+  "customer": {
+   "ref": "19"
+  },
+  "amt": "17,505.60",
+  "ccy": "EUR",
+  "inv_dt": 1708041600,
+  "due": "2024-04-01",
+  "state": "paid",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10059",
+  "customer": {
+   "ref": "19"
+  },
+  "amt": "9,516.00",
+  "ccy": "EUR",
+  "inv_dt": 1695168000,
+  "due": "2023-11-04",
+  "state": "paid",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10060",
+  "customer": {
+   "ref": "19"
+  },
+  "amt": "12,521.89",
+  "ccy": "EUR",
+  "inv_dt": 1679616000,
+  "due": "2023-05-08",
+  "state": "overdue",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10061",
+  "customer": {
+   "ref": "20"
+  },
+  "amt": "2,576.24",
+  "ccy": "AUD",
+  "inv_dt": 1688947200,
+  "due": "2023-08-24",
+  "state": "overdue",
+  "memo": ""
+ },
+ {
+  "id": "INV-10062",
+  "customer": {
+   "ref": "20"
+  },
+  "amt": "8,765.25",
+  "ccy": "AUD",
+  "inv_dt": 1647388800,
+  "due": "2022-04-30",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10063",
+  "customer": {
+   "ref": "20"
+  },
+  "amt": "3,455.24",
+  "ccy": "aud",
+  "inv_dt": 1697068800,
+  "due": "2023-10-27",
+  "state": "paid",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10064",
+  "customer": {
+   "ref": "21"
+  },
+  "amt": "6,615.45",
+  "ccy": "EUR",
+  "inv_dt": 1657843200,
+  "due": "2022-07-30",
+  "state": "Settled",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10065",
+  "customer": {
+   "ref": "21"
+  },
+  "amt": "24,956.24",
+  "ccy": "eur",
+  "inv_dt": 1712188800,
+  "due": "2024-05-04",
+  "state": "Settled",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10066",
+  "customer": {
+   "ref": "21"
+  },
+  "amt": "12,133.99",
+  "ccy": "eur",
+  "inv_dt": 1671753600,
+  "due": "2023-02-06",
+  "state": "PAID",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10067",
+  "customer": {
+   "ref": "21"
+  },
+  "amt": "19,093.45",
+  "ccy": "eur",
+  "inv_dt": 1727308800,
+  "due": "2024-10-11",
+  "state": "Outstanding",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10068",
+  "customer": {
+   "ref": "22"
+  },
+  "amt": "24,787.56",
+  "ccy": "gbp",
+  "inv_dt": 1707696000,
+  "due": "2024-03-28",
+  "state": "Outstanding",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10069",
+  "customer": {
+   "ref": "22"
+  },
+  "amt": "17,881.62",
+  "ccy": "gbp",
+  "inv_dt": 1655510400,
+  "due": "2022-07-03",
+  "state": "paid",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10070",
+  "customer": {
+   "ref": "22"
+  },
+  "amt": "6,299.06",
+  "ccy": "gbp",
+  "inv_dt": 1695340800,
+  "due": "2023-10-22",
+  "state": "Outstanding",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10071",
+  "customer": {
+   "ref": "23"
+  },
+  "amt": "7,009.30",
+  "ccy": "sgd",
+  "inv_dt": 1636070400,
+  "due": "2021-12-05",
+  "state": "paid",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10072",
+  "customer": {
+   "ref": "23"
+  },
+  "amt": "23,924.27",
+  "ccy": "sgd",
+  "inv_dt": 1703721600,
+  "due": "2024-01-27",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10073",
+  "customer": {
+   "ref": "24"
+  },
+  "amt": "12,804.50",
+  "ccy": "CAD",
+  "inv_dt": 1680739200,
+  "due": "2023-05-21",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10074",
+  "customer": {
+   "ref": "24"
+  },
+  "amt": "21,041.32",
+  "ccy": "CAD",
+  "inv_dt": 1643846400,
+  "due": "2022-03-20",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10075",
+  "customer": {
+   "ref": "24"
+  },
+  "amt": "1,721.88",
+  "ccy": "cad",
+  "inv_dt": 1626912000,
+  "due": "2021-08-21",
+  "state": "OPEN",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10076",
+  "customer": {
+   "ref": "25"
+  },
+  "amt": "1,134.85",
+  "ccy": "eur",
+  "inv_dt": 1603152000,
+  "due": "2020-11-04",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10077",
+  "customer": {
+   "ref": "25"
+  },
+  "amt": "24,175.59",
+  "ccy": "EUR",
+  "inv_dt": 1640649600,
+  "due": "2022-02-11",
+  "state": "overdue",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10078",
+  "customer": {
+   "ref": "25"
+  },
+  "amt": "11,354.11",
+  "ccy": "EUR",
+  "inv_dt": 1648684800,
+  "due": "2022-05-15",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10079",
+  "customer": {
+   "ref": "25"
+  },
+  "amt": "7,398.03",
+  "ccy": "eur",
+  "inv_dt": 1647907200,
+  "due": "2022-04-21",
+  "state": "PAID",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10080",
+  "customer": {
+   "ref": "26"
+  },
+  "amt": "7,662.20",
+  "ccy": "gbp",
+  "inv_dt": 1653955200,
+  "due": "2022-04-16",
+  "state": "PAID",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10081",
+  "customer": {
+   "ref": "26"
+  },
+  "amt": "20,674.47",
+  "ccy": "GBP",
+  "inv_dt": 1697500800,
+  "due": "2023-11-01",
+  "state": "paid",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10082",
+  "customer": {
+   "ref": "26"
+  },
+  "amt": "14,029.96",
+  "ccy": "gbp",
+  "inv_dt": 1661644800,
+  "due": "2022-09-27",
+  "state": "OPEN",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10083",
+  "customer": {
+   "ref": "27"
+  },
+  "amt": "17,315.64",
+  "ccy": "AUD",
+  "inv_dt": 1661385600,
+  "due": "2022-10-09",
+  "state": "Settled",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10084",
+  "customer": {
+   "ref": "27"
+  },
+  "amt": "16,846.18",
+  "ccy": "AUD",
+  "inv_dt": 1690848000,
+  "due": "2023-09-15",
+  "state": "paid",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10085",
+  "customer": {
+   "ref": "28"
+  },
+  "amt": "10,636.37",
+  "ccy": "EUR",
+  "inv_dt": 1649808000,
+  "due": "2022-05-13",
+  "state": "Settled",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10086",
+  "customer": {
+   "ref": "28"
+  },
+  "amt": "17,002.33",
+  "ccy": "EUR",
+  "inv_dt": 1690329600,
+  "due": "2023-09-09",
+  "state": "Outstanding",
+  "memo": ""
+ },
+ {
+  "id": "INV-10087",
+  "customer": {
+   "ref": "29"
+  },
+  "amt": "22,808.02",
+  "ccy": "inr",
+  "inv_dt": 1616025600,
+  "due": "2021-04-17",
+  "state": "paid",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10088",
+  "customer": {
+   "ref": "29"
+  },
+  "amt": "21,794.92",
+  "ccy": "INR",
+  "inv_dt": 1574467200,
+  "due": "2019-12-23",
+  "state": "OPEN",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10089",
+  "customer": {
+   "ref": "30"
+  },
+  "amt": "18,590.54",
+  "ccy": "EUR",
+  "inv_dt": 1612483200,
+  "due": "2021-02-20",
+  "state": "Settled",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10090",
+  "customer": {
+   "ref": "30"
+  },
+  "amt": "5,545.09",
+  "ccy": "EUR",
+  "inv_dt": 1605744000,
+  "due": "2020-12-19",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10091",
+  "customer": {
+   "ref": "30"
+  },
+  "amt": "20,380.28",
+  "ccy": "EUR",
+  "inv_dt": 1618963200,
+  "due": "2021-05-06",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10092",
+  "customer": {
+   "ref": "31"
+  },
+  "amt": "10,086.86",
+  "ccy": "cad",
+  "inv_dt": 1622160000,
+  "due": "2021-07-12",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10093",
+  "customer": {
+   "ref": "31"
+  },
+  "amt": "623.54",
+  "ccy": "cad",
+  "inv_dt": 1617062400,
+  "due": "2021-05-14",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10094",
+  "customer": {
+   "ref": "31"
+  },
+  "amt": "4,808.90",
+  "ccy": "cad",
+  "inv_dt": 1588204800,
+  "due": "2020-05-30",
+  "state": "overdue",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10095",
+  "customer": {
+   "ref": "31"
+  },
+  "amt": "6,508.01",
+  "ccy": "cad",
+  "inv_dt": 1625616000,
+  "due": "2021-08-06",
+  "state": "overdue",
+  "memo": ""
+ },
+ {
+  "id": "INV-10096",
+  "customer": {
+   "ref": "32"
+  },
+  "amt": "11,518.27",
+  "ccy": "EUR",
+  "inv_dt": 1710633600,
+  "due": "2024-04-16",
+  "state": "OPEN",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10097",
+  "customer": {
+   "ref": "32"
+  },
+  "amt": "10,272.81",
+  "ccy": "EUR",
+  "inv_dt": 1707350400,
+  "due": "2024-03-09",
+  "state": "paid",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10098",
+  "customer": {
+   "ref": "32"
+  },
+  "amt": "8,044.77",
+  "ccy": "eur",
+  "inv_dt": 1699488000,
+  "due": "2023-12-24",
+  "state": "Settled",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10099",
+  "customer": {
+   "ref": "33"
+  },
+  "amt": "2,978.04",
+  "ccy": "AUD",
+  "inv_dt": 1679443200,
+  "due": "2023-04-21",
+  "state": "Outstanding",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10100",
+  "customer": {
+   "ref": "33"
+  },
+  "amt": "17,453.94",
+  "ccy": "aud",
+  "inv_dt": 1678579200,
+  "due": "2023-04-11",
+  "state": "overdue",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10101",
+  "customer": {
+   "ref": "34"
+  },
+  "amt": "157.59",
+  "ccy": "inr",
+  "inv_dt": 1617667200,
+  "due": "2021-05-06",
+  "state": "OPEN",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10102",
+  "customer": {
+   "ref": "34"
+  },
+  "amt": "24,667.95",
+  "ccy": "INR",
+  "inv_dt": 1668124800,
+  "due": "2022-12-26",
+  "state": "Past Due",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10103",
+  "customer": {
+   "ref": "34"
+  },
+  "amt": "6,282.54",
+  "ccy": "inr",
+  "inv_dt": 1637366400,
+  "due": "2021-12-20",
+  "state": "Settled",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10104",
+  "customer": {
+   "ref": "34"
+  },
+  "amt": "13,993.54",
+  "ccy": "INR",
+  "inv_dt": 1624579200,
+  "due": "2021-08-09",
+  "state": "OPEN",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10105",
+  "customer": {
+   "ref": "35"
+  },
+  "amt": "13,546.32",
+  "ccy": "SGD",
+  "inv_dt": 1730160000,
+  "due": "2024-11-13",
+  "state": "overdue",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "",
+  "customer": {
+   "ref": "35"
+  },
+  "amt": "24,032.93",
+  "ccy": "SGD",
+  "inv_dt": 1710979200,
+  "due": "2024-04-20",
+  "state": "PAID",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10107",
+  "customer": {
+   "ref": "35"
+  },
+  "amt": "17,279.15",
+  "ccy": "SGD",
+  "inv_dt": 1758499200,
+  "due": "2025-10-07",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10108",
+  "customer": {
+   "ref": "36"
+  },
+  "amt": "16,039.99",
+  "ccy": "eur",
+  "inv_dt": 1629936000,
+  "due": "2021-09-25",
+  "state": "Past Due",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10109",
+  "customer": {
+   "ref": "36"
+  },
+  "amt": "6,429.75",
+  "ccy": "eur",
+  "inv_dt": 1637625600,
+  "due": "2021-12-23",
+  "state": "Past Due",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10110",
+  "customer": {
+   "ref": "36"
+  },
+  "amt": "21,117.61",
+  "ccy": "eur",
+  "inv_dt": 1578700800,
+  "due": "2020-02-25",
+  "state": "Settled",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10111",
+  "customer": {
+   "ref": "37"
+  },
+  "amt": "18,517.78",
+  "ccy": "eur",
+  "inv_dt": 1743465600,
+  "due": "2025-04-16",
+  "state": "paid",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10112",
+  "customer": {
+   "ref": "37"
+  },
+  "amt": "693.72",
+  "ccy": "EUR",
+  "inv_dt": 1709078400,
+  "due": "2024-04-13",
+  "state": "paid",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10113",
+  "customer": {
+   "ref": "38"
+  },
+  "amt": "3,188.52",
+  "ccy": "EUR",
+  "inv_dt": 1568592000,
+  "due": "2019-10-16",
+  "state": "OPEN",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10114",
+  "customer": {
+   "ref": "38"
+  },
+  "amt": "14,250.28",
+  "ccy": "EUR",
+  "inv_dt": 1578355200,
+  "due": "2020-02-21",
+  "state": "Outstanding",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10115",
+  "customer": {
+   "ref": "38"
+  },
+  "amt": "3,418.66",
+  "ccy": "EUR",
+  "inv_dt": 1612396800,
+  "due": "2021-03-06",
+  "state": "void",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10116",
+  "customer": {
+   "ref": "38"
+  },
+  "amt": "22,431.74",
+  "ccy": "eur",
+  "inv_dt": 1630886400,
+  "due": "2021-10-06",
+  "state": "Past Due",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10117",
+  "customer": {
+   "ref": "39"
+  },
+  "amt": "20,516.00",
+  "ccy": "INR",
+  "inv_dt": 1612310400,
+  "due": "2021-03-20",
+  "state": "PAID",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10118",
+  "customer": {
+   "ref": "39"
+  },
+  "amt": "9,896.97",
+  "ccy": "inr",
+  "inv_dt": 1554854400,
+  "due": "2019-05-25",
+  "state": "OPEN",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10119",
+  "customer": {
+   "ref": "39"
+  },
+  "amt": "9,591.46",
+  "ccy": "inr",
+  "inv_dt": 1574208000,
+  "due": "2020-01-04",
+  "state": "Settled",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10120",
+  "customer": {
+   "ref": "39"
+  },
+  "amt": "4,265.57",
+  "ccy": "inr",
+  "inv_dt": 1557446400,
+  "due": "2019-06-09",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10121",
+  "customer": {
+   "ref": "40"
+  },
+  "amt": "1,979.00",
+  "ccy": "USD",
+  "inv_dt": 1604188800,
+  "due": "2020-12-01",
+  "state": "OPEN",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10122",
+  "customer": {
+   "ref": "40"
+  },
+  "amt": "15,085.04",
+  "ccy": "usd",
+  "inv_dt": 1627603200,
+  "due": "2021-08-29",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10123",
+  "customer": {
+   "ref": "40"
+  },
+  "amt": "22,328.73",
+  "ccy": "USD",
+  "inv_dt": 1623283200,
+  "due": "2021-07-10",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10124",
+  "customer": {
+   "ref": "41"
+  },
+  "amt": "7,392.94",
+  "ccy": "inr",
+  "inv_dt": 1716940800,
+  "due": "2024-06-13",
+  "state": "Outstanding",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10125",
+  "customer": {
+   "ref": "41"
+  },
+  "amt": "10,151.13",
+  "ccy": "INR",
+  "inv_dt": 1735689600,
+  "due": "2025-01-31",
+  "state": "overdue",
+  "memo": ""
+ },
+ {
+  "id": "INV-10126",
+  "customer": {
+   "ref": "42"
+  },
+  "amt": "19,392.02",
+  "ccy": "USD",
+  "inv_dt": 1599350400,
+  "due": "2020-10-21",
+  "state": "PAID",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10127",
+  "customer": {
+   "ref": "42"
+  },
+  "amt": "444.15",
+  "ccy": "usd",
+  "inv_dt": 1601424000,
+  "due": "2020-10-30",
+  "state": "Past Due",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10128",
+  "customer": {
+   "ref": "43"
+  },
+  "amt": "6,675.97",
+  "ccy": "aud",
+  "inv_dt": 1634774400,
+  "due": "2021-11-05",
+  "state": "Settled",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10129",
+  "customer": {
+   "ref": "43"
+  },
+  "amt": "24,694.54",
+  "ccy": "AUD",
+  "inv_dt": 1616976000,
+  "due": "2021-04-28",
+  "state": "Outstanding",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10130",
+  "customer": {
+   "ref": "43"
+  },
+  "amt": "10,539.87",
+  "ccy": "aud",
+  "inv_dt": 1623974400,
+  "due": "2021-07-18",
+  "state": "OPEN",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10131",
+  "customer": {
+   "ref": "43"
+  },
+  "amt": "16,185.20",
+  "ccy": "aud",
+  "inv_dt": 1604016000,
+  "due": "2020-11-29",
+  "state": "Settled",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10132",
+  "customer": {
+   "ref": "44"
+  },
+  "amt": "15,105.83",
+  "ccy": "eur",
+  "inv_dt": 1750636800,
+  "due": "2025-08-07",
+  "state": "PAID",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10133",
+  "customer": {
+   "ref": "44"
+  },
+  "amt": "12,432.87",
+  "ccy": "eur",
+  "inv_dt": 1761955200,
+  "due": "2025-11-16",
+  "state": "Past Due",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10134",
+  "customer": {
+   "ref": "44"
+  },
+  "amt": "16,651.29",
+  "ccy": "eur",
+  "inv_dt": 1758326400,
+  "due": "2025-10-20",
+  "state": "Settled",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10135",
+  "customer": {
+   "ref": "45"
+  },
+  "amt": "2,107.06",
+  "ccy": "EUR",
+  "inv_dt": 1620777600,
+  "due": "2021-06-26",
+  "state": "OPEN",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10136",
+  "customer": {
+   "ref": "45"
+  },
+  "amt": "12,053.85",
+  "ccy": "eur",
+  "inv_dt": 1625616000,
+  "due": "2021-07-22",
+  "state": "Outstanding",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10137",
+  "customer": {
+   "ref": "45"
+  },
+  "amt": "9,235.71",
+  "ccy": "EUR",
+  "inv_dt": 1583107200,
+  "due": "2020-04-16",
+  "state": "PAID",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10138",
+  "customer": {
+   "ref": "45"
+  },
+  "amt": "5,786.93",
+  "ccy": "eur",
+  "inv_dt": 1574121600,
+  "due": "2020-01-03",
+  "state": "PAID",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10139",
+  "customer": {
+   "ref": "46"
+  },
+  "amt": "1,703.50",
+  "ccy": "CAD",
+  "inv_dt": 1711497600,
+  "due": "2024-04-26",
+  "state": "Outstanding",
+  "memo": ""
+ },
+ {
+  "id": "INV-10140",
+  "customer": {
+   "ref": "46"
+  },
+  "amt": "24,359.08",
+  "ccy": "CAD",
+  "inv_dt": 1657324800,
+  "due": "2022-08-08",
+  "state": "OPEN",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10141",
+  "customer": {
+   "ref": "46"
+  },
+  "amt": "12,427.82",
+  "ccy": "cad",
+  "inv_dt": 1662336000,
+  "due": "2022-10-05",
+  "state": "Outstanding",
+  "memo": ""
+ },
+ {
+  "id": "INV-10142",
+  "customer": {
+   "ref": "46"
+  },
+  "amt": "-8,471.94",
+  "ccy": "CAD",
+  "inv_dt": 1669852800,
+  "due": "2022-12-16",
+  "state": "Outstanding",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10143",
+  "customer": {
+   "ref": "47"
+  },
+  "amt": "21,096.79",
+  "ccy": "dollars",
+  "inv_dt": 1736726400,
+  "due": "2025-02-12",
+  "state": "OPEN",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10144",
+  "customer": {
+   "ref": "47"
+  },
+  "amt": "20,260.16",
+  "ccy": "inr",
+  "inv_dt": 1712534400,
+  "due": "2024-05-08",
+  "state": "Outstanding",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10145",
+  "customer": {
+   "ref": "47"
+  },
+  "amt": "4,880.56",
+  "ccy": "INR",
+  "inv_dt": 1719705600,
+  "due": "2024-07-30",
+  "state": "overdue",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10146",
+  "customer": {
+   "ref": "48"
+  },
+  "amt": "9,512.96",
+  "ccy": "SGD",
+  "inv_dt": 1669334400,
+  "due": "2023-01-09",
+  "state": "OPEN",
+  "memo": ""
+ },
+ {
+  "id": "INV-10147",
+  "customer": {
+   "ref": "48"
+  },
+  "amt": "23,425.38",
+  "ccy": "sgd",
+  "inv_dt": 1640304000,
+  "due": "2021-11-24",
+  "state": "Settled",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10148",
+  "customer": {
+   "ref": "49"
+  },
+  "amt": "11,142.19",
+  "ccy": "INR",
+  "inv_dt": 1570838400,
+  "due": "2019-11-26",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10149",
+  "customer": {
+   "ref": "49"
+  },
+  "amt": "11,045.84",
+  "ccy": "inr",
+  "inv_dt": 1602201600,
+  "due": "2020-11-23",
+  "state": "PAID",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10150",
+  "customer": {
+   "ref": "49"
+  },
+  "amt": "15,630.73",
+  "ccy": "inr",
+  "inv_dt": 1626048000,
+  "due": "2021-07-27",
+  "state": "OPEN",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10151",
+  "customer": {
+   "ref": "50"
+  },
+  "amt": "23,597.13",
+  "ccy": "usd",
+  "inv_dt": 1603065600,
+  "due": "2020-11-18",
+  "state": "overdue",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10152",
+  "customer": {
+   "ref": "50"
+  },
+  "amt": "2,701.51",
+  "ccy": "USD",
+  "inv_dt": 1620432000,
+  "due": "2021-06-22",
+  "state": "Outstanding",
+  "memo": ""
+ },
+ {
+  "id": "INV-10153",
+  "customer": {
+   "ref": "50"
+  },
+  "amt": "N/A",
+  "ccy": "usd",
+  "inv_dt": 1662854400,
+  "due": "2022-10-26",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10154",
+  "customer": {
+   "ref": "51"
+  },
+  "amt": "1,610.78",
+  "ccy": "EUR",
+  "inv_dt": 1667692800,
+  "due": "2022-12-06",
+  "state": "Past Due",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10155",
+  "customer": {
+   "ref": "51"
+  },
+  "amt": "4,126.52",
+  "ccy": "EUR",
+  "inv_dt": 1673913600,
+  "due": "2023-02-01",
+  "state": "void",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10156",
+  "customer": {
+   "ref": "9155"
+  },
+  "amt": "19,077.19",
+  "ccy": "EUR",
+  "inv_dt": 1724112000,
+  "due": "2024-09-19",
+  "state": "Outstanding",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10157",
+  "customer": {
+   "ref": "52"
+  },
+  "amt": "22,707.31",
+  "ccy": "eur",
+  "inv_dt": 1755475200,
+  "due": "2025-09-17",
+  "state": "Settled",
+  "memo": ""
+ },
+ {
+  "id": "INV-10158",
+  "customer": {
+   "ref": "53"
+  },
+  "amt": "17,451.51",
+  "ccy": "AUD",
+  "inv_dt": 1634083200,
+  "due": "2021-11-27",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10159",
+  "customer": {
+   "ref": "53"
+  },
+  "amt": "17,167.62",
+  "ccy": "aud",
+  "inv_dt": 1663718400,
+  "due": "2022-10-21",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10160",
+  "customer": {
+   "ref": "53"
+  },
+  "amt": "9,162.95",
+  "ccy": "aud",
+  "inv_dt": 1653177600,
+  "due": "2022-06-21",
+  "state": "Settled",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10161",
+  "customer": {
+   "ref": "53"
+  },
+  "amt": "15,262.15",
+  "ccy": "aud",
+  "inv_dt": 1641254400,
+  "due": "2022-01-19",
+  "state": "overdue",
+  "memo": ""
+ },
+ {
+  "id": "INV-10162",
+  "customer": {
+   "ref": "54"
+  },
+  "amt": "15,093.87",
+  "ccy": "gbp",
+  "inv_dt": 1733011200,
+  "due": "2024-12-16",
+  "state": "Settled",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10163",
+  "customer": {
+   "ref": "54"
+  },
+  "amt": "5,173.74",
+  "ccy": "gbp",
+  "inv_dt": 1701648000,
+  "due": "2024-01-03",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10164",
+  "customer": {
+   "ref": "54"
+  },
+  "amt": "945.79",
+  "ccy": "gbp",
+  "inv_dt": 1703635200,
+  "due": "2024-01-11",
+  "state": "OPEN",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10165",
+  "customer": {
+   "ref": "55"
+  },
+  "amt": "23,730.11",
+  "ccy": "aud",
+  "inv_dt": 1581811200,
+  "due": "2020-03-02",
+  "state": "Settled",
+  "memo": "renewal Q3"
+ },
+ {
+  "id": "INV-10166",
+  "customer": {
+   "ref": "55"
+  },
+  "amt": "23,295.15",
+  "ccy": "AUD",
+  "inv_dt": 1638403200,
+  "due": "2021-12-17",
+  "state": "PAID",
+  "memo": ""
+ },
+ {
+  "id": "INV-10167",
+  "customer": {
+   "ref": "56"
+  },
+  "amt": "6,238.87",
+  "ccy": "CAD",
+  "inv_dt": 1723161600,
+  "due": "2024-09-23",
+  "state": "paid",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10168",
+  "customer": {
+   "ref": "56"
+  },
+  "amt": "6,118.65",
+  "ccy": "cad",
+  "inv_dt": 1770076800,
+  "due": "2026-02-18",
+  "state": "Settled",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10169",
+  "customer": {
+   "ref": "57"
+  },
+  "amt": "1,131.29",
+  "ccy": "inr",
+  "inv_dt": 1642550400,
+  "due": "2022-02-03",
+  "state": "paid",
+  "memo": ""
+ },
+ {
+  "id": "INV-10170",
+  "customer": {
+   "ref": "57"
+  },
+  "amt": "10,029.57",
+  "ccy": "inr",
+  "inv_dt": 1702684800,
+  "due": "2024-01-30",
+  "state": "Settled",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10171",
+  "customer": {
+   "ref": "58"
+  },
+  "amt": "2,247.77",
+  "ccy": "EUR",
+  "inv_dt": 1627084800,
+  "due": "2021-08-08",
+  "state": "Outstanding",
+  "memo": ""
+ },
+ {
+  "id": "INV-10172",
+  "customer": {
+   "ref": "58"
+  },
+  "amt": "4,816.79",
+  "ccy": "EUR",
+  "inv_dt": 1650153600,
+  "due": "2022-06-01",
+  "state": "PAID",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10173",
+  "customer": {
+   "ref": "59"
+  },
+  "amt": "15,235.01",
+  "ccy": "gbp",
+  "inv_dt": 1689292800,
+  "due": "2023-08-28",
+  "state": "paid",
+  "memo": "see SF case"
+ },
+ {
+  "id": "INV-10174",
+  "customer": {
+   "ref": "59"
+  },
+  "amt": "21,182.52",
+  "ccy": "gbp",
+  "inv_dt": 1660435200,
+  "due": "2022-08-29",
+  "state": "Past Due",
+  "memo": "call before invoicing"
+ },
+ {
+  "id": "INV-10175",
+  "customer": {
+   "ref": "59"
+  },
+  "amt": "21,921.24",
+  "ccy": "gbp",
+  "inv_dt": 1624320000,
+  "due": "2021-07-22",
+  "state": "paid",
+  "memo": "migrated 2022"
+ },
+ {
+  "id": "INV-10176",
+  "customer": {
+   "ref": "60"
+  },
+  "amt": "20,139.95",
+  "ccy": "cad",
+  "inv_dt": 1688688000,
+  "due": "2023-08-06",
+  "state": "PAID",
+  "memo": "VIP"
+ },
+ {
+  "id": "INV-10177",
+  "customer": {
+   "ref": "60"
+  },
+  "amt": "20,613.36",
+  "ccy": "CAD",
+  "inv_dt": 1692835200,
+  "due": "2023-10-08",
+  "state": "overdue",
+  "memo": "call before invoicing"
+ }
+]

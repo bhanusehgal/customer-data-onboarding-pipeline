@@ -1,0 +1,438 @@
+{
+  "scenario": "abbreviated",
+  "description": "Terse, abbreviated column names exported from a legacy system, amounts already in cents as integers, ISO dates in billing, and a P1-P4 priority scale in support.",
+  "files": {
+    "crm": "crm_customers.csv",
+    "billing": "billing_invoices.json",
+    "support": "support_tickets.xlsx"
+  },
+  "mappings": {
+    "crm": {
+      "cid": "source_customer_id",
+      "nm": "legal_name",
+      "eml": "email",
+      "ph": "phone",
+      "cc": "country",
+      "ind": "industry",
+      "crt_dt": "created_at",
+      "sts": "status",
+      "own": null,
+      "rmk": null
+    },
+    "billing": {
+      "inv_no": "invoice_id",
+      "cust_no": "customer_ref",
+      "amt_c": "amount_cents",
+      "cur": "currency",
+      "iss_dt": "issued_at",
+      "due_dt": "due_at",
+      "pay_sts": "status"
+    },
+    "support": {
+      "tkt": "ticket_id",
+      "req_eml": "customer_ref",
+      "opn": "opened_at",
+      "cls": "closed_at",
+      "prio": "priority",
+      "cat": "category",
+      "sts": "status"
+    }
+  },
+  "expected_transforms": {
+    "billing": {
+      "amt_c": {
+        "name": "to_cents",
+        "args": {
+          "unit": "minor"
+        }
+      }
+    }
+  },
+  "expected_drift": null,
+  "drift_of": null,
+  "defects": [
+    {
+      "source": "crm",
+      "row": 59,
+      "defect_type": "missing_required",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 3,
+      "defect_type": "missing_required",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 31,
+      "defect_type": "missing_required",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 17,
+      "defect_type": "invalid_email",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 44,
+      "defect_type": "invalid_email",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 48,
+      "defect_type": "bad_date_format",
+      "field": "created_at",
+      "detail": "%d/%m/%Y"
+    },
+    {
+      "source": "crm",
+      "row": 15,
+      "defect_type": "bad_date_format",
+      "field": "created_at",
+      "detail": "%d/%m/%Y"
+    },
+    {
+      "source": "crm",
+      "row": 16,
+      "defect_type": "bad_date_format",
+      "field": "created_at",
+      "detail": "%d/%m/%Y"
+    },
+    {
+      "source": "crm",
+      "row": 1,
+      "defect_type": "invalid_country",
+      "field": "country",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 2,
+      "defect_type": "invalid_country",
+      "field": "country",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 52,
+      "defect_type": "future_date",
+      "field": "created_at",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 61,
+      "defect_type": "duplicate_exact",
+      "field": null,
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 62,
+      "defect_type": "duplicate_exact",
+      "field": null,
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 63,
+      "defect_type": "duplicate_conflict",
+      "field": "legal_name",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 172,
+      "defect_type": "orphan_reference",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 130,
+      "defect_type": "orphan_reference",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 19,
+      "defect_type": "orphan_reference",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 65,
+      "defect_type": "negative_amount",
+      "field": "amount_cents",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 102,
+      "defect_type": "negative_amount",
+      "field": "amount_cents",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 98,
+      "defect_type": "unparseable_amount",
+      "field": "amount_cents",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 55,
+      "defect_type": "unparseable_amount",
+      "field": "amount_cents",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 128,
+      "defect_type": "invalid_currency",
+      "field": "currency",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 137,
+      "defect_type": "invalid_currency",
+      "field": "currency",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 22,
+      "defect_type": "dates_swapped",
+      "field": "due_at",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 11,
+      "defect_type": "dates_swapped",
+      "field": "due_at",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 29,
+      "defect_type": "missing_required",
+      "field": "invoice_id",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 7,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 8,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 16,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 20,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 25,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 33,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 37,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 42,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 54,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 57,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 61,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 73,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 82,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 83,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 86,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 88,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 91,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 99,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 109,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 115,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 119,
+      "defect_type": "identity_domain_only",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 71,
+      "defect_type": "dates_swapped",
+      "field": "closed_at",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 10,
+      "defect_type": "dates_swapped",
+      "field": "closed_at",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 58,
+      "defect_type": "invalid_enum",
+      "field": "priority",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 47,
+      "defect_type": "invalid_enum",
+      "field": "priority",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 44,
+      "defect_type": "orphan_reference",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 6,
+      "defect_type": "orphan_reference",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "support",
+      "row": 114,
+      "defect_type": "missing_required",
+      "field": "opened_at",
+      "detail": ""
+    }
+  ],
+  "counts": {
+    "customers": 60,
+    "invoices": 174,
+    "tickets": 124
+  }
+}

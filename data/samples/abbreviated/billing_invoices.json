@@ -1,0 +1,1568 @@
+[
+ {
+  "inv_no": "INV-10001",
+  "cust_no": "C0001",
+  "amt_c": 72443,
+  "cur": "CAD",
+  "iss_dt": "2025-01-06T00:00:00Z",
+  "due_dt": "2025-02-20",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10002",
+  "cust_no": "C0001",
+  "amt_c": 969441,
+  "cur": "cad",
+  "iss_dt": "2024-09-02T00:00:00Z",
+  "due_dt": "2024-09-17",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10003",
+  "cust_no": "C0001",
+  "amt_c": 1517916,
+  "cur": "CAD",
+  "iss_dt": "2023-01-19T00:00:00Z",
+  "due_dt": "2023-02-03",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10004",
+  "cust_no": "C0001",
+  "amt_c": 2347633,
+  "cur": "CAD",
+  "iss_dt": "2023-12-11T00:00:00Z",
+  "due_dt": "2023-12-26",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10005",
+  "cust_no": "C0002",
+  "amt_c": 1030757,
+  "cur": "eur",
+  "iss_dt": "2020-09-22T00:00:00Z",
+  "due_dt": "2020-10-22",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10006",
+  "cust_no": "C0002",
+  "amt_c": 299069,
+  "cur": "eur",
+  "iss_dt": "2020-07-07T00:00:00Z",
+  "due_dt": "2020-08-21",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "INV-10007",
+  "cust_no": "C0002",
+  "amt_c": 390632,
+  "cur": "eur",
+  "iss_dt": "2020-09-26T00:00:00Z",
+  "due_dt": "2020-11-10",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10008",
+  "cust_no": "C0002",
+  "amt_c": 1992506,
+  "cur": "eur",
+  "iss_dt": "2021-04-29T00:00:00Z",
+  "due_dt": "2021-05-29",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10009",
+  "cust_no": "C0003",
+  "amt_c": 865744,
+  "cur": "SGD",
+  "iss_dt": "2020-05-18T00:00:00Z",
+  "due_dt": "2020-06-02",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10010",
+  "cust_no": "C0003",
+  "amt_c": 2076771,
+  "cur": "sgd",
+  "iss_dt": "2021-01-04T00:00:00Z",
+  "due_dt": "2021-02-03",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10011",
+  "cust_no": "C0003",
+  "amt_c": 1210103,
+  "cur": "SGD",
+  "iss_dt": "2021-09-05T00:00:00Z",
+  "due_dt": "2021-08-21",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10012",
+  "cust_no": "C0004",
+  "amt_c": 329940,
+  "cur": "eur",
+  "iss_dt": "2021-03-17T00:00:00Z",
+  "due_dt": "2021-05-01",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10013",
+  "cust_no": "C0004",
+  "amt_c": 1281818,
+  "cur": "EUR",
+  "iss_dt": "2021-05-13T00:00:00Z",
+  "due_dt": "2021-06-27",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10014",
+  "cust_no": "C0004",
+  "amt_c": 2028419,
+  "cur": "eur",
+  "iss_dt": "2020-09-07T00:00:00Z",
+  "due_dt": "2020-09-22",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10015",
+  "cust_no": "C0004",
+  "amt_c": 422413,
+  "cur": "eur",
+  "iss_dt": "2022-07-15T00:00:00Z",
+  "due_dt": "2022-08-29",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10016",
+  "cust_no": "C0005",
+  "amt_c": 2171507,
+  "cur": "GBP",
+  "iss_dt": "2023-02-07T00:00:00Z",
+  "due_dt": "2023-03-09",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10017",
+  "cust_no": "C0005",
+  "amt_c": 502037,
+  "cur": "gbp",
+  "iss_dt": "2023-08-06T00:00:00Z",
+  "due_dt": "2023-09-20",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10018",
+  "cust_no": "C0005",
+  "amt_c": 1988675,
+  "cur": "gbp",
+  "iss_dt": "2022-07-12T00:00:00Z",
+  "due_dt": "2022-07-27",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10019",
+  "cust_no": "C9018",
+  "amt_c": 2129912,
+  "cur": "USD",
+  "iss_dt": "2024-10-17T00:00:00Z",
+  "due_dt": "2024-11-16",
+  "pay_sts": "Past Due"
+ },
+ {
+  "inv_no": "INV-10020",
+  "cust_no": "C0006",
+  "amt_c": 885121,
+  "cur": "USD",
+  "iss_dt": "2023-08-01T00:00:00Z",
+  "due_dt": "2023-08-16",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10021",
+  "cust_no": "C0007",
+  "amt_c": 2203090,
+  "cur": "EUR",
+  "iss_dt": "2021-02-07T00:00:00Z",
+  "due_dt": "2021-03-09",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "INV-10022",
+  "cust_no": "C0007",
+  "amt_c": 2138828,
+  "cur": "eur",
+  "iss_dt": "2021-02-27T00:00:00Z",
+  "due_dt": "2021-01-28",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10023",
+  "cust_no": "C0008",
+  "amt_c": 975493,
+  "cur": "aud",
+  "iss_dt": "2021-08-30T00:00:00Z",
+  "due_dt": "2021-09-29",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10024",
+  "cust_no": "C0008",
+  "amt_c": 1657893,
+  "cur": "aud",
+  "iss_dt": "2022-01-01T00:00:00Z",
+  "due_dt": "2022-01-16",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10025",
+  "cust_no": "C0008",
+  "amt_c": 1895625,
+  "cur": "aud",
+  "iss_dt": "2022-01-07T00:00:00Z",
+  "due_dt": "2022-02-06",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10026",
+  "cust_no": "C0008",
+  "amt_c": 1750590,
+  "cur": "aud",
+  "iss_dt": "2021-01-13T00:00:00Z",
+  "due_dt": "2021-02-12",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10027",
+  "cust_no": "C0009",
+  "amt_c": 1394675,
+  "cur": "CAD",
+  "iss_dt": "2021-08-08T00:00:00Z",
+  "due_dt": "2021-08-23",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10028",
+  "cust_no": "C0009",
+  "amt_c": 1675421,
+  "cur": "cad",
+  "iss_dt": "2020-03-12T00:00:00Z",
+  "due_dt": "2020-03-27",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "",
+  "cust_no": "C0010",
+  "amt_c": 54164,
+  "cur": "AUD",
+  "iss_dt": "2021-05-30T00:00:00Z",
+  "due_dt": "2021-07-14",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10030",
+  "cust_no": "C0010",
+  "amt_c": 277534,
+  "cur": "aud",
+  "iss_dt": "2020-06-15T00:00:00Z",
+  "due_dt": "2020-07-15",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10031",
+  "cust_no": "C0011",
+  "amt_c": 1517924,
+  "cur": "aud",
+  "iss_dt": "2020-11-01T00:00:00Z",
+  "due_dt": "2020-12-01",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10032",
+  "cust_no": "C0011",
+  "amt_c": 207451,
+  "cur": "aud",
+  "iss_dt": "2023-01-06T00:00:00Z",
+  "due_dt": "2023-02-05",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10033",
+  "cust_no": "C0011",
+  "amt_c": 1202990,
+  "cur": "AUD",
+  "iss_dt": "2022-12-17T00:00:00Z",
+  "due_dt": "2023-01-31",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "INV-10034",
+  "cust_no": "C0011",
+  "amt_c": 1119544,
+  "cur": "AUD",
+  "iss_dt": "2021-04-27T00:00:00Z",
+  "due_dt": "2021-05-27",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10035",
+  "cust_no": "C0012",
+  "amt_c": 1570940,
+  "cur": "gbp",
+  "iss_dt": "2023-12-18T00:00:00Z",
+  "due_dt": "2024-01-17",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10036",
+  "cust_no": "C0012",
+  "amt_c": 1682896,
+  "cur": "gbp",
+  "iss_dt": "2024-01-27T00:00:00Z",
+  "due_dt": "2024-03-12",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10037",
+  "cust_no": "C0013",
+  "amt_c": 212517,
+  "cur": "gbp",
+  "iss_dt": "2020-03-08T00:00:00Z",
+  "due_dt": "2020-04-22",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10038",
+  "cust_no": "C0013",
+  "amt_c": 586215,
+  "cur": "GBP",
+  "iss_dt": "2021-09-06T00:00:00Z",
+  "due_dt": "2021-10-21",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10039",
+  "cust_no": "C0013",
+  "amt_c": 210424,
+  "cur": "gbp",
+  "iss_dt": "2021-04-27T00:00:00Z",
+  "due_dt": "2021-06-11",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10040",
+  "cust_no": "C0013",
+  "amt_c": 1745076,
+  "cur": "gbp",
+  "iss_dt": "2021-04-13T00:00:00Z",
+  "due_dt": "2021-05-13",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10041",
+  "cust_no": "C0014",
+  "amt_c": 1096228,
+  "cur": "eur",
+  "iss_dt": "2024-12-04T00:00:00Z",
+  "due_dt": "2025-01-03",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10042",
+  "cust_no": "C0014",
+  "amt_c": 2031612,
+  "cur": "EUR",
+  "iss_dt": "2023-09-13T00:00:00Z",
+  "due_dt": "2023-10-28",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10043",
+  "cust_no": "C0014",
+  "amt_c": 706843,
+  "cur": "eur",
+  "iss_dt": "2023-03-11T00:00:00Z",
+  "due_dt": "2023-04-25",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10044",
+  "cust_no": "C0015",
+  "amt_c": 2089886,
+  "cur": "usd",
+  "iss_dt": "2023-02-24T00:00:00Z",
+  "due_dt": "2023-04-10",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10045",
+  "cust_no": "C0015",
+  "amt_c": 1892270,
+  "cur": "USD",
+  "iss_dt": "2022-09-05T00:00:00Z",
+  "due_dt": "2022-10-05",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10046",
+  "cust_no": "C0016",
+  "amt_c": 385484,
+  "cur": "sgd",
+  "iss_dt": "2022-11-19T00:00:00Z",
+  "due_dt": "2022-12-04",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10047",
+  "cust_no": "C0016",
+  "amt_c": 1344189,
+  "cur": "SGD",
+  "iss_dt": "2022-06-16T00:00:00Z",
+  "due_dt": "2022-07-01",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10048",
+  "cust_no": "C0017",
+  "amt_c": 89228,
+  "cur": "CAD",
+  "iss_dt": "2021-10-28T00:00:00Z",
+  "due_dt": "2021-12-12",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10049",
+  "cust_no": "C0017",
+  "amt_c": 1740953,
+  "cur": "cad",
+  "iss_dt": "2022-05-02T00:00:00Z",
+  "due_dt": "2022-06-16",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10050",
+  "cust_no": "C0017",
+  "amt_c": 1138468,
+  "cur": "cad",
+  "iss_dt": "2022-04-25T00:00:00Z",
+  "due_dt": "2022-05-25",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10051",
+  "cust_no": "C0017",
+  "amt_c": 1168987,
+  "cur": "cad",
+  "iss_dt": "2022-08-28T00:00:00Z",
+  "due_dt": "2022-10-12",
+  "pay_sts": "Past Due"
+ },
+ {
+  "inv_no": "INV-10052",
+  "cust_no": "C0018",
+  "amt_c": 2116394,
+  "cur": "EUR",
+  "iss_dt": "2023-06-04T00:00:00Z",
+  "due_dt": "2023-07-19",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10053",
+  "cust_no": "C0018",
+  "amt_c": 910815,
+  "cur": "EUR",
+  "iss_dt": "2023-12-01T00:00:00Z",
+  "due_dt": "2023-12-16",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10054",
+  "cust_no": "C0019",
+  "amt_c": 1681702,
+  "cur": "gbp",
+  "iss_dt": "2022-02-21T00:00:00Z",
+  "due_dt": "2022-04-07",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10055",
+  "cust_no": "C0019",
+  "amt_c": "N/A",
+  "cur": "gbp",
+  "iss_dt": "2021-12-09T00:00:00Z",
+  "due_dt": "2021-12-24",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10056",
+  "cust_no": "C0020",
+  "amt_c": 1990031,
+  "cur": "eur",
+  "iss_dt": "2024-07-18T00:00:00Z",
+  "due_dt": "2024-09-01",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10057",
+  "cust_no": "C0020",
+  "amt_c": 1647158,
+  "cur": "eur",
+  "iss_dt": "2022-08-10T00:00:00Z",
+  "due_dt": "2022-09-24",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10058",
+  "cust_no": "C0020",
+  "amt_c": 1047138,
+  "cur": "EUR",
+  "iss_dt": "2023-08-30T00:00:00Z",
+  "due_dt": "2023-09-14",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10059",
+  "cust_no": "C0020",
+  "amt_c": 2195960,
+  "cur": "EUR",
+  "iss_dt": "2022-10-30T00:00:00Z",
+  "due_dt": "2022-12-14",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10060",
+  "cust_no": "C0021",
+  "amt_c": 1923160,
+  "cur": "eur",
+  "iss_dt": "2021-06-21T00:00:00Z",
+  "due_dt": "2021-07-06",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10061",
+  "cust_no": "C0021",
+  "amt_c": 10729,
+  "cur": "eur",
+  "iss_dt": "2019-08-14T00:00:00Z",
+  "due_dt": "2019-08-29",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10062",
+  "cust_no": "C0021",
+  "amt_c": 1279155,
+  "cur": "eur",
+  "iss_dt": "2019-08-12T00:00:00Z",
+  "due_dt": "2019-08-27",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10063",
+  "cust_no": "C0021",
+  "amt_c": 1839716,
+  "cur": "eur",
+  "iss_dt": "2020-12-26T00:00:00Z",
+  "due_dt": "2021-02-09",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10064",
+  "cust_no": "C0022",
+  "amt_c": 1264756,
+  "cur": "USD",
+  "iss_dt": "2020-05-17T00:00:00Z",
+  "due_dt": "2020-07-01",
+  "pay_sts": "Past Due"
+ },
+ {
+  "inv_no": "INV-10065",
+  "cust_no": "C0022",
+  "amt_c": -1632733,
+  "cur": "usd",
+  "iss_dt": "2020-09-18T00:00:00Z",
+  "due_dt": "2020-10-18",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10066",
+  "cust_no": "C0023",
+  "amt_c": 48879,
+  "cur": "EUR",
+  "iss_dt": "2021-12-08T00:00:00Z",
+  "due_dt": "2022-01-22",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10067",
+  "cust_no": "C0023",
+  "amt_c": 1173548,
+  "cur": "eur",
+  "iss_dt": "2023-03-23T00:00:00Z",
+  "due_dt": "2023-04-22",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10068",
+  "cust_no": "C0023",
+  "amt_c": 1998570,
+  "cur": "eur",
+  "iss_dt": "2022-08-12T00:00:00Z",
+  "due_dt": "2022-09-26",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10069",
+  "cust_no": "C0023",
+  "amt_c": 127812,
+  "cur": "EUR",
+  "iss_dt": "2022-08-16T00:00:00Z",
+  "due_dt": "2022-09-15",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10070",
+  "cust_no": "C0024",
+  "amt_c": 96382,
+  "cur": "SGD",
+  "iss_dt": "2023-09-24T00:00:00Z",
+  "due_dt": "2023-10-09",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10071",
+  "cust_no": "C0024",
+  "amt_c": 1766674,
+  "cur": "SGD",
+  "iss_dt": "2025-06-19T00:00:00Z",
+  "due_dt": "2025-07-04",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10072",
+  "cust_no": "C0024",
+  "amt_c": 1784737,
+  "cur": "sgd",
+  "iss_dt": "2025-06-12T00:00:00Z",
+  "due_dt": "2025-07-12",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10073",
+  "cust_no": "C0025",
+  "amt_c": 1422891,
+  "cur": "AUD",
+  "iss_dt": "2022-12-21T00:00:00Z",
+  "due_dt": "2023-02-04",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10074",
+  "cust_no": "C0025",
+  "amt_c": 1667446,
+  "cur": "aud",
+  "iss_dt": "2022-12-07T00:00:00Z",
+  "due_dt": "2022-12-22",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10075",
+  "cust_no": "C0026",
+  "amt_c": 2122613,
+  "cur": "EUR",
+  "iss_dt": "2023-08-09T00:00:00Z",
+  "due_dt": "2023-08-24",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10076",
+  "cust_no": "C0026",
+  "amt_c": 1312430,
+  "cur": "eur",
+  "iss_dt": "2022-02-04T00:00:00Z",
+  "due_dt": "2022-02-19",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10077",
+  "cust_no": "C0026",
+  "amt_c": 1116582,
+  "cur": "eur",
+  "iss_dt": "2022-02-25T00:00:00Z",
+  "due_dt": "2022-03-27",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10078",
+  "cust_no": "C0027",
+  "amt_c": 790648,
+  "cur": "EUR",
+  "iss_dt": "2021-07-24T00:00:00Z",
+  "due_dt": "2021-08-08",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10079",
+  "cust_no": "C0027",
+  "amt_c": 241630,
+  "cur": "eur",
+  "iss_dt": "2022-01-14T00:00:00Z",
+  "due_dt": "2022-02-28",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10080",
+  "cust_no": "C0027",
+  "amt_c": 232995,
+  "cur": "eur",
+  "iss_dt": "2021-04-10T00:00:00Z",
+  "due_dt": "2021-04-25",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10081",
+  "cust_no": "C0027",
+  "amt_c": 600218,
+  "cur": "eur",
+  "iss_dt": "2021-11-04T00:00:00Z",
+  "due_dt": "2021-12-04",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10082",
+  "cust_no": "C0028",
+  "amt_c": 1654710,
+  "cur": "gbp",
+  "iss_dt": "2021-09-20T00:00:00Z",
+  "due_dt": "2021-10-20",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10083",
+  "cust_no": "C0028",
+  "amt_c": 479818,
+  "cur": "GBP",
+  "iss_dt": "2022-01-31T00:00:00Z",
+  "due_dt": "2022-02-15",
+  "pay_sts": "Past Due"
+ },
+ {
+  "inv_no": "INV-10084",
+  "cust_no": "C0029",
+  "amt_c": 783094,
+  "cur": "gbp",
+  "iss_dt": "2024-01-20T00:00:00Z",
+  "due_dt": "2024-03-05",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "INV-10085",
+  "cust_no": "C0029",
+  "amt_c": 1966322,
+  "cur": "gbp",
+  "iss_dt": "2025-08-11T00:00:00Z",
+  "due_dt": "2025-08-26",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10086",
+  "cust_no": "C0029",
+  "amt_c": 1593044,
+  "cur": "gbp",
+  "iss_dt": "2025-07-20T00:00:00Z",
+  "due_dt": "2025-08-19",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "INV-10087",
+  "cust_no": "C0030",
+  "amt_c": 462001,
+  "cur": "EUR",
+  "iss_dt": "2020-03-19T00:00:00Z",
+  "due_dt": "2020-04-03",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10088",
+  "cust_no": "C0030",
+  "amt_c": 1479158,
+  "cur": "EUR",
+  "iss_dt": "2019-12-19T00:00:00Z",
+  "due_dt": "2020-01-18",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "INV-10089",
+  "cust_no": "C0030",
+  "amt_c": 2358545,
+  "cur": "eur",
+  "iss_dt": "2020-02-01T00:00:00Z",
+  "due_dt": "2020-02-16",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10090",
+  "cust_no": "C0031",
+  "amt_c": 1818823,
+  "cur": "USD",
+  "iss_dt": "2021-05-30T00:00:00Z",
+  "due_dt": "2021-06-14",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10091",
+  "cust_no": "C0031",
+  "amt_c": 825891,
+  "cur": "USD",
+  "iss_dt": "2020-06-07T00:00:00Z",
+  "due_dt": "2020-07-07",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10092",
+  "cust_no": "C0031",
+  "amt_c": 814610,
+  "cur": "USD",
+  "iss_dt": "2020-05-11T00:00:00Z",
+  "due_dt": "2020-06-10",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10093",
+  "cust_no": "C0032",
+  "amt_c": 1728027,
+  "cur": "usd",
+  "iss_dt": "2020-07-10T00:00:00Z",
+  "due_dt": "2020-07-25",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10094",
+  "cust_no": "C0032",
+  "amt_c": 1702739,
+  "cur": "USD",
+  "iss_dt": "2022-08-03T00:00:00Z",
+  "due_dt": "2022-08-18",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10095",
+  "cust_no": "C0032",
+  "amt_c": 267479,
+  "cur": "usd",
+  "iss_dt": "2021-09-27T00:00:00Z",
+  "due_dt": "2021-10-12",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10096",
+  "cust_no": "C0033",
+  "amt_c": 1427160,
+  "cur": "cad",
+  "iss_dt": "2023-11-18T00:00:00Z",
+  "due_dt": "2023-12-18",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10097",
+  "cust_no": "C0033",
+  "amt_c": 187811,
+  "cur": "CAD",
+  "iss_dt": "2025-06-07T00:00:00Z",
+  "due_dt": "2025-07-07",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10098",
+  "cust_no": "C0033",
+  "amt_c": "N/A",
+  "cur": "CAD",
+  "iss_dt": "2025-08-21T00:00:00Z",
+  "due_dt": "2025-09-20",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10099",
+  "cust_no": "C0033",
+  "amt_c": 279022,
+  "cur": "cad",
+  "iss_dt": "2025-09-22T00:00:00Z",
+  "due_dt": "2025-10-07",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10100",
+  "cust_no": "C0034",
+  "amt_c": 1958471,
+  "cur": "eur",
+  "iss_dt": "2023-05-05T00:00:00Z",
+  "due_dt": "2023-06-04",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10101",
+  "cust_no": "C0034",
+  "amt_c": 2074779,
+  "cur": "eur",
+  "iss_dt": "2023-03-20T00:00:00Z",
+  "due_dt": "2023-04-04",
+  "pay_sts": "Past Due"
+ },
+ {
+  "inv_no": "INV-10102",
+  "cust_no": "C0035",
+  "amt_c": -1277194,
+  "cur": "EUR",
+  "iss_dt": "2020-01-06T00:00:00Z",
+  "due_dt": "2020-02-20",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10103",
+  "cust_no": "C0035",
+  "amt_c": 995453,
+  "cur": "EUR",
+  "iss_dt": "2021-09-10T00:00:00Z",
+  "due_dt": "2021-10-10",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10104",
+  "cust_no": "C0036",
+  "amt_c": 336412,
+  "cur": "AUD",
+  "iss_dt": "2024-06-09T00:00:00Z",
+  "due_dt": "2024-07-24",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10105",
+  "cust_no": "C0036",
+  "amt_c": 675826,
+  "cur": "aud",
+  "iss_dt": "2025-07-14T00:00:00Z",
+  "due_dt": "2025-07-29",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10106",
+  "cust_no": "C0036",
+  "amt_c": 147034,
+  "cur": "AUD",
+  "iss_dt": "2025-03-31T00:00:00Z",
+  "due_dt": "2025-04-30",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10107",
+  "cust_no": "C0037",
+  "amt_c": 1794098,
+  "cur": "inr",
+  "iss_dt": "2022-01-05T00:00:00Z",
+  "due_dt": "2022-01-20",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "INV-10108",
+  "cust_no": "C0037",
+  "amt_c": 357667,
+  "cur": "INR",
+  "iss_dt": "2022-04-22T00:00:00Z",
+  "due_dt": "2022-05-07",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10109",
+  "cust_no": "C0037",
+  "amt_c": 1879699,
+  "cur": "INR",
+  "iss_dt": "2022-12-17T00:00:00Z",
+  "due_dt": "2023-01-01",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10110",
+  "cust_no": "C0038",
+  "amt_c": 990381,
+  "cur": "EUR",
+  "iss_dt": "2024-03-14T00:00:00Z",
+  "due_dt": "2024-04-28",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10111",
+  "cust_no": "C0038",
+  "amt_c": 513201,
+  "cur": "EUR",
+  "iss_dt": "2025-01-29T00:00:00Z",
+  "due_dt": "2025-02-28",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10112",
+  "cust_no": "C0038",
+  "amt_c": 1127672,
+  "cur": "eur",
+  "iss_dt": "2024-07-01T00:00:00Z",
+  "due_dt": "2024-07-31",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10113",
+  "cust_no": "C0039",
+  "amt_c": 1847967,
+  "cur": "EUR",
+  "iss_dt": "2022-09-20T00:00:00Z",
+  "due_dt": "2022-10-05",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10114",
+  "cust_no": "C0039",
+  "amt_c": 648079,
+  "cur": "eur",
+  "iss_dt": "2022-10-28T00:00:00Z",
+  "due_dt": "2022-11-27",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10115",
+  "cust_no": "C0039",
+  "amt_c": 794578,
+  "cur": "eur",
+  "iss_dt": "2023-10-14T00:00:00Z",
+  "due_dt": "2023-11-13",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10116",
+  "cust_no": "C0040",
+  "amt_c": 2132873,
+  "cur": "eur",
+  "iss_dt": "2022-02-12T00:00:00Z",
+  "due_dt": "2022-03-29",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10117",
+  "cust_no": "C0040",
+  "amt_c": 426705,
+  "cur": "eur",
+  "iss_dt": "2023-09-11T00:00:00Z",
+  "due_dt": "2023-10-26",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10118",
+  "cust_no": "C0040",
+  "amt_c": 434213,
+  "cur": "EUR",
+  "iss_dt": "2021-07-13T00:00:00Z",
+  "due_dt": "2021-07-28",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10119",
+  "cust_no": "C0041",
+  "amt_c": 1885294,
+  "cur": "EUR",
+  "iss_dt": "2022-10-20T00:00:00Z",
+  "due_dt": "2022-11-19",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10120",
+  "cust_no": "C0041",
+  "amt_c": 981822,
+  "cur": "eur",
+  "iss_dt": "2021-04-08T00:00:00Z",
+  "due_dt": "2021-04-23",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10121",
+  "cust_no": "C0042",
+  "amt_c": 2451091,
+  "cur": "eur",
+  "iss_dt": "2025-04-22T00:00:00Z",
+  "due_dt": "2025-05-07",
+  "pay_sts": "Past Due"
+ },
+ {
+  "inv_no": "INV-10122",
+  "cust_no": "C0042",
+  "amt_c": 2155289,
+  "cur": "eur",
+  "iss_dt": "2024-01-12T00:00:00Z",
+  "due_dt": "2024-01-27",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10123",
+  "cust_no": "C0042",
+  "amt_c": 31589,
+  "cur": "EUR",
+  "iss_dt": "2023-09-19T00:00:00Z",
+  "due_dt": "2023-10-04",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10124",
+  "cust_no": "C0042",
+  "amt_c": 1471746,
+  "cur": "eur",
+  "iss_dt": "2024-12-22T00:00:00Z",
+  "due_dt": "2025-01-06",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10125",
+  "cust_no": "C0043",
+  "amt_c": 190247,
+  "cur": "usd",
+  "iss_dt": "2021-04-26T00:00:00Z",
+  "due_dt": "2021-05-11",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "INV-10126",
+  "cust_no": "C0043",
+  "amt_c": 858296,
+  "cur": "USD",
+  "iss_dt": "2021-01-11T00:00:00Z",
+  "due_dt": "2021-01-26",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10127",
+  "cust_no": "C0043",
+  "amt_c": 1564481,
+  "cur": "USD",
+  "iss_dt": "2022-01-25T00:00:00Z",
+  "due_dt": "2022-02-09",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10128",
+  "cust_no": "C0044",
+  "amt_c": 136980,
+  "cur": "dollars",
+  "iss_dt": "2019-12-16T00:00:00Z",
+  "due_dt": "2020-01-15",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10129",
+  "cust_no": "C0044",
+  "amt_c": 1716989,
+  "cur": "inr",
+  "iss_dt": "2019-07-25T00:00:00Z",
+  "due_dt": "2019-08-09",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10130",
+  "cust_no": "C9129",
+  "amt_c": 653238,
+  "cur": "eur",
+  "iss_dt": "2024-10-21T00:00:00Z",
+  "due_dt": "2024-12-05",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10131",
+  "cust_no": "C0045",
+  "amt_c": 691562,
+  "cur": "EUR",
+  "iss_dt": "2025-02-03T00:00:00Z",
+  "due_dt": "2025-03-05",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10132",
+  "cust_no": "C0045",
+  "amt_c": 1193251,
+  "cur": "EUR",
+  "iss_dt": "2024-05-30T00:00:00Z",
+  "due_dt": "2024-07-14",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10133",
+  "cust_no": "C0045",
+  "amt_c": 1315140,
+  "cur": "eur",
+  "iss_dt": "2023-05-29T00:00:00Z",
+  "due_dt": "2023-07-13",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10134",
+  "cust_no": "C0046",
+  "amt_c": 1751698,
+  "cur": "usd",
+  "iss_dt": "2024-09-02T00:00:00Z",
+  "due_dt": "2024-09-17",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10135",
+  "cust_no": "C0046",
+  "amt_c": 1530809,
+  "cur": "usd",
+  "iss_dt": "2025-10-04T00:00:00Z",
+  "due_dt": "2025-11-18",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10136",
+  "cust_no": "C0046",
+  "amt_c": 1703581,
+  "cur": "usd",
+  "iss_dt": "2025-07-20T00:00:00Z",
+  "due_dt": "2025-08-04",
+  "pay_sts": "Past Due"
+ },
+ {
+  "inv_no": "INV-10137",
+  "cust_no": "C0047",
+  "amt_c": 1782356,
+  "cur": "pounds",
+  "iss_dt": "2022-11-16T00:00:00Z",
+  "due_dt": "2022-12-01",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10138",
+  "cust_no": "C0047",
+  "amt_c": 2428450,
+  "cur": "gbp",
+  "iss_dt": "2023-07-29T00:00:00Z",
+  "due_dt": "2023-08-28",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10139",
+  "cust_no": "C0047",
+  "amt_c": 550155,
+  "cur": "gbp",
+  "iss_dt": "2022-11-22T00:00:00Z",
+  "due_dt": "2022-12-07",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10140",
+  "cust_no": "C0048",
+  "amt_c": 1668960,
+  "cur": "EUR",
+  "iss_dt": "2024-04-23T00:00:00Z",
+  "due_dt": "2024-05-08",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10141",
+  "cust_no": "C0048",
+  "amt_c": 2120871,
+  "cur": "EUR",
+  "iss_dt": "2023-07-21T00:00:00Z",
+  "due_dt": "2023-08-05",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10142",
+  "cust_no": "C0049",
+  "amt_c": 2190898,
+  "cur": "EUR",
+  "iss_dt": "2020-08-11T00:00:00Z",
+  "due_dt": "2020-08-26",
+  "pay_sts": "overdue"
+ },
+ {
+  "inv_no": "INV-10143",
+  "cust_no": "C0049",
+  "amt_c": 1614500,
+  "cur": "eur",
+  "iss_dt": "2020-06-18T00:00:00Z",
+  "due_dt": "2020-07-18",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10144",
+  "cust_no": "C0049",
+  "amt_c": 832711,
+  "cur": "eur",
+  "iss_dt": "2022-05-19T00:00:00Z",
+  "due_dt": "2022-06-18",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10145",
+  "cust_no": "C0050",
+  "amt_c": 1324217,
+  "cur": "EUR",
+  "iss_dt": "2022-04-29T00:00:00Z",
+  "due_dt": "2022-05-14",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10146",
+  "cust_no": "C0050",
+  "amt_c": 1631950,
+  "cur": "EUR",
+  "iss_dt": "2022-10-03T00:00:00Z",
+  "due_dt": "2022-10-18",
+  "pay_sts": "Past Due"
+ },
+ {
+  "inv_no": "INV-10147",
+  "cust_no": "C0051",
+  "amt_c": 677246,
+  "cur": "INR",
+  "iss_dt": "2023-08-14T00:00:00Z",
+  "due_dt": "2023-09-28",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10148",
+  "cust_no": "C0051",
+  "amt_c": 1701531,
+  "cur": "INR",
+  "iss_dt": "2022-04-24T00:00:00Z",
+  "due_dt": "2022-06-08",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10149",
+  "cust_no": "C0051",
+  "amt_c": 1988717,
+  "cur": "inr",
+  "iss_dt": "2024-01-06T00:00:00Z",
+  "due_dt": "2024-01-21",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10150",
+  "cust_no": "C0051",
+  "amt_c": 1681654,
+  "cur": "INR",
+  "iss_dt": "2021-10-21T00:00:00Z",
+  "due_dt": "2021-12-05",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10151",
+  "cust_no": "C0052",
+  "amt_c": 631910,
+  "cur": "inr",
+  "iss_dt": "2021-02-05T00:00:00Z",
+  "due_dt": "2021-02-20",
+  "pay_sts": "Past Due"
+ },
+ {
+  "inv_no": "INV-10152",
+  "cust_no": "C0052",
+  "amt_c": 812804,
+  "cur": "inr",
+  "iss_dt": "2023-01-15T00:00:00Z",
+  "due_dt": "2023-01-30",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10153",
+  "cust_no": "C0052",
+  "amt_c": 164923,
+  "cur": "INR",
+  "iss_dt": "2023-02-11T00:00:00Z",
+  "due_dt": "2023-03-28",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10154",
+  "cust_no": "C0053",
+  "amt_c": 1916484,
+  "cur": "USD",
+  "iss_dt": "2024-10-24T00:00:00Z",
+  "due_dt": "2024-12-08",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10155",
+  "cust_no": "C0053",
+  "amt_c": 1289355,
+  "cur": "USD",
+  "iss_dt": "2025-11-25T00:00:00Z",
+  "due_dt": "2026-01-09",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10156",
+  "cust_no": "C0054",
+  "amt_c": 1790682,
+  "cur": "INR",
+  "iss_dt": "2023-06-27T00:00:00Z",
+  "due_dt": "2023-07-27",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10157",
+  "cust_no": "C0054",
+  "amt_c": 2117160,
+  "cur": "INR",
+  "iss_dt": "2024-01-15T00:00:00Z",
+  "due_dt": "2024-02-14",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10158",
+  "cust_no": "C0054",
+  "amt_c": 2058118,
+  "cur": "INR",
+  "iss_dt": "2022-10-18T00:00:00Z",
+  "due_dt": "2022-11-17",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10159",
+  "cust_no": "C0054",
+  "amt_c": 1927203,
+  "cur": "inr",
+  "iss_dt": "2024-12-04T00:00:00Z",
+  "due_dt": "2024-12-19",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10160",
+  "cust_no": "C0055",
+  "amt_c": 286524,
+  "cur": "AUD",
+  "iss_dt": "2019-05-07T00:00:00Z",
+  "due_dt": "2019-05-22",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10161",
+  "cust_no": "C0055",
+  "amt_c": 389672,
+  "cur": "AUD",
+  "iss_dt": "2020-01-27T00:00:00Z",
+  "due_dt": "2020-02-26",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10162",
+  "cust_no": "C0055",
+  "amt_c": 175988,
+  "cur": "aud",
+  "iss_dt": "2020-11-20T00:00:00Z",
+  "due_dt": "2020-12-05",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10163",
+  "cust_no": "C0056",
+  "amt_c": 1320861,
+  "cur": "eur",
+  "iss_dt": "2021-02-02T00:00:00Z",
+  "due_dt": "2021-03-19",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10164",
+  "cust_no": "C0056",
+  "amt_c": 2118610,
+  "cur": "eur",
+  "iss_dt": "2019-03-09T00:00:00Z",
+  "due_dt": "2019-04-08",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10165",
+  "cust_no": "C0057",
+  "amt_c": 283420,
+  "cur": "inr",
+  "iss_dt": "2023-06-14T00:00:00Z",
+  "due_dt": "2023-07-29",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10166",
+  "cust_no": "C0057",
+  "amt_c": 464645,
+  "cur": "INR",
+  "iss_dt": "2025-08-30T00:00:00Z",
+  "due_dt": "2025-09-14",
+  "pay_sts": "paid"
+ },
+ {
+  "inv_no": "INV-10167",
+  "cust_no": "C0058",
+  "amt_c": 697527,
+  "cur": "USD",
+  "iss_dt": "2021-07-06T00:00:00Z",
+  "due_dt": "2021-08-20",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10168",
+  "cust_no": "C0058",
+  "amt_c": 279794,
+  "cur": "USD",
+  "iss_dt": "2021-04-29T00:00:00Z",
+  "due_dt": "2021-05-29",
+  "pay_sts": "Outstanding"
+ },
+ {
+  "inv_no": "INV-10169",
+  "cust_no": "C0058",
+  "amt_c": 670918,
+  "cur": "USD",
+  "iss_dt": "2021-05-31T00:00:00Z",
+  "due_dt": "2021-06-30",
+  "pay_sts": "void"
+ },
+ {
+  "inv_no": "INV-10170",
+  "cust_no": "C0059",
+  "amt_c": 1919292,
+  "cur": "sgd",
+  "iss_dt": "2023-07-01T00:00:00Z",
+  "due_dt": "2023-07-16",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10171",
+  "cust_no": "C0059",
+  "amt_c": 878771,
+  "cur": "sgd",
+  "iss_dt": "2022-07-22T00:00:00Z",
+  "due_dt": "2022-09-05",
+  "pay_sts": "Settled"
+ },
+ {
+  "inv_no": "INV-10172",
+  "cust_no": "C9171",
+  "amt_c": 1000724,
+  "cur": "sgd",
+  "iss_dt": "2022-08-18T00:00:00Z",
+  "due_dt": "2022-09-17",
+  "pay_sts": "PAID"
+ },
+ {
+  "inv_no": "INV-10173",
+  "cust_no": "C0060",
+  "amt_c": 1697256,
+  "cur": "usd",
+  "iss_dt": "2024-02-29T00:00:00Z",
+  "due_dt": "2024-03-15",
+  "pay_sts": "OPEN"
+ },
+ {
+  "inv_no": "INV-10174",
+  "cust_no": "C0060",
+  "amt_c": 1379994,
+  "cur": "USD",
+  "iss_dt": "2024-06-06T00:00:00Z",
+  "due_dt": "2024-07-06",
+  "pay_sts": "paid"
+ }
+]

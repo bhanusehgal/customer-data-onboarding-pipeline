@@ -1,0 +1,17 @@
+# Billing system exposed as a paginated REST API returning JSON.
+name: billing
+display_name: Billing (REST API)
+entity: invoice
+connector:
+  type: rest
+  options:
+    # "inprocess" calls the bundled mock API inside this app. In a customer
+    # environment set BILLING_API_BASE_URL to the real endpoint.
+    base_url_env: BILLING_API_BASE_URL
+    default_base_url: inprocess
+    path: /mock/billing/invoices
+    page_size: 50
+    records_key: data
+    next_page_key: next_page
+    auth_header_env: BILLING_API_TOKEN
+load_order: 2

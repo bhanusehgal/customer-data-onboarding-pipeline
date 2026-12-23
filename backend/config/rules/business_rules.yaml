@@ -1,0 +1,51 @@
+# Business rules evaluated after type/required/referential/duplicate checks.
+# Expressions use a small, sandboxed language (see app/validation/expressions.py):
+# field names, literals, comparisons, and/or/not, `is None`, `in`, and a few
+# whitelisted functions (now, len, lower, count_related).
+# severity: error -> record goes to the exception queue; warn -> loaded with a flag.
+rules:
+  - id: INVOICE_DUE_AFTER_ISSUE
+    entity: invoice
+    description: Due date cannot be before the issue date.
+    when: "due_at is not None and issued_at is not None"
+    check: "due_at >= issued_at"
+    severity: error
+    fix: {swap: [issued_at, due_at], note: "Dates look swapped; swap issued_at and due_at."}
+
+  - id: INVOICE_AMOUNT_NON_NEGATIVE
+    entity: invoice
+    description: Invoice amounts must be zero or positive (credit notes come through a separate feed).
+    when: "amount_cents is not None"
+    check: "amount_cents >= 0"
+    severity: error
+    fix: {note: "Negative totals are credit notes; confirm with the customer and route to the credit-note feed or ignore."}
+
+  - id: INVOICE_AMOUNT_REASONABLE
+    entity: invoice
+    description: Flag invoices above 1,000,000.00 for review (possible cents/dollars unit mix-up).
+    when: "amount_cents is not None"
+    check: "amount_cents <= 100000000"
+    severity: warn
+
+  - id: TICKET_CLOSED_AFTER_OPENED
+    entity: support_ticket
+    description: A ticket cannot be closed before it was opened.
+    when: "closed_at is not None and opened_at is not None"
+    check: "closed_at >= opened_at"
+    severity: error
+    fix: {swap: [opened_at, closed_at], note: "Timestamps look swapped; swap opened_at and closed_at."}
+
+  - id: TICKET_CLOSED_STATUS_HAS_CLOSED_AT
+    entity: support_ticket
+    description: Solved/closed tickets should carry a closed_at timestamp.
+    when: "status in ['solved', 'closed']"
+    check: "closed_at is not None"
+    severity: warn
+
+  - id: CUSTOMER_CREATED_NOT_IN_FUTURE
+    entity: customer
+    description: A customer cannot be created in the future.
+    when: "created_at is not None"
+    check: "created_at <= now()"
+    severity: error
+    fix: {note: "Creation date is in the future; likely a day/month swap or a typo. Confirm with the source system."}

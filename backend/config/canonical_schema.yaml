@@ -1,0 +1,149 @@
+# Canonical schema for the risk platform.
+# Adding a field or an entity here is a config change: the mapper, validator and
+# storage layer read this file at runtime (see docs/data-contract.md).
+version: 1
+
+entities:
+  customer:
+    description: A customer organization as known to the risk platform.
+    natural_key: [source_customer_id]
+    fields:
+      source_customer_id:
+        type: string
+        required: true
+        description: The customer's identifier in the system of record (CRM).
+        synonyms: [customer id, customer number, cust no, account id, account number, client id]
+      legal_name:
+        type: string
+        required: true
+        description: Registered company name.
+        synonyms: [account name, company, company name, organization, org name, business name]
+      email:
+        type: email
+        required: true
+        description: Primary contact email address.
+        synonyms: [email address, e mail, contact email, primary email, mail]
+      phone:
+        type: phone
+        required: false
+        description: Primary phone number, normalized to E.164.
+        synonyms: [phone number, telephone, tel, mobile, contact phone]
+      country:
+        type: country
+        required: true
+        description: ISO 3166-1 alpha-2 country code.
+        synonyms: [country code, nation, region country, hq country]
+      industry:
+        type: string
+        required: false
+        description: Industry or vertical.
+        synonyms: [vertical, sector, segment]
+      created_at:
+        type: datetime
+        required: true
+        description: When the customer relationship started (account creation date).
+        synonyms: [created, created date, creation date, signup date, start date, onboarded]
+      status:
+        type: enum
+        required: false
+        description: Lifecycle status of the customer.
+        values: [active, churned, prospect]
+        value_synonyms:
+          active: [active, live, customer, current, a]
+          churned: [churned, cancelled, canceled, inactive, lost, former, c]
+          prospect: [prospect, lead, trial, pending, p]
+
+  invoice:
+    description: A billing invoice issued to a customer.
+    natural_key: [invoice_id]
+    fields:
+      invoice_id:
+        type: string
+        required: true
+        description: Unique invoice identifier in the billing system.
+        synonyms: [invoice number, invoice no, inv id, bill id, id]
+      customer_ref:
+        type: customer_ref
+        required: true
+        description: Reference to the customer (an ID or email); resolved to a platform customer_id by identity resolution.
+        synonyms: [customer, customer id, customer ref, account, client, bill to]
+      amount_cents:
+        type: integer
+        required: true
+        description: Invoice total in minor currency units (cents).
+        synonyms: [amount, total, invoice amount, amount due, grand total]
+      currency:
+        type: currency
+        required: true
+        description: ISO 4217 currency code.
+        synonyms: [currency code, ccy, cur]
+      issued_at:
+        type: datetime
+        required: true
+        description: Invoice issue date.
+        synonyms: [invoice date, issue date, issued, billed at, date]
+      due_at:
+        type: datetime
+        required: false
+        description: Payment due date.
+        synonyms: [due date, due, payment due]
+      status:
+        type: enum
+        required: false
+        description: Payment status.
+        values: [paid, open, void, overdue]
+        value_synonyms:
+          paid: [paid, settled, closed, complete]
+          open: [open, outstanding, unpaid, pending, issued]
+          void: [void, voided, cancelled, canceled]
+          overdue: [overdue, late, past due, delinquent]
+
+  support_ticket:
+    description: A customer support ticket.
+    natural_key: [ticket_id]
+    fields:
+      ticket_id:
+        type: string
+        required: true
+        description: Unique ticket identifier.
+        synonyms: [ticket number, ticket no, case id, case number, issue id, ticket]
+      customer_ref:
+        type: customer_ref
+        required: true
+        description: Reference to the customer (an ID or the requester's email); resolved by identity resolution.
+        synonyms: [requester, requester email, customer, customer email, account, reported by, submitter]
+      opened_at:
+        type: datetime
+        required: true
+        description: When the ticket was opened.
+        synonyms: [opened, created, created at, submitted, date opened, reported at]
+      closed_at:
+        type: datetime
+        required: false
+        description: When the ticket was closed (empty if still open).
+        synonyms: [closed, resolved, resolved at, date closed, solved at]
+      priority:
+        type: enum
+        required: false
+        description: Ticket priority.
+        values: [low, medium, high, urgent]
+        value_synonyms:
+          low: [low, p4, minor, lowest, "4"]
+          medium: [medium, normal, p3, moderate, "3"]
+          high: [high, p2, major, important, "2"]
+          urgent: [urgent, p1, critical, highest, blocker, sev1, "1"]
+      category:
+        type: string
+        required: false
+        description: Topic or category of the ticket.
+        synonyms: [topic, type, issue type, category name, subject area]
+      status:
+        type: enum
+        required: false
+        description: Ticket status.
+        values: [open, pending, solved, closed]
+        value_synonyms:
+          open: [open, new, in progress, active]
+          pending: [pending, waiting, on hold, awaiting customer]
+          solved: [solved, resolved, fixed, done]
+          closed: [closed, archived, complete]

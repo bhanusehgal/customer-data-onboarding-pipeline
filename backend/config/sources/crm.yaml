@@ -1,0 +1,10 @@
+# CRM export delivered as a CSV file.
+name: crm
+display_name: CRM (accounts export)
+entity: customer
+connector:
+  type: csv
+  options:
+    delimiter: ","
+    encoding: utf-8
+load_order: 1

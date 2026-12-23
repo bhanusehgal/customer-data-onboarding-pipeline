@@ -1,0 +1,49 @@
+name: baseline
+description: >
+  The "typical" messy enterprise delivery: abbreviated headers with punctuation, a
+  CUST- prefixed ID in the CRM but bare numbers in billing, mixed country styles,
+  epoch timestamps and string amounts in the billing API, and an Excel export with a
+  banner row above the header.
+seed: 42
+sources:
+  crm:
+    format: csv
+    headers:
+      source_customer_id: "Cust #"
+      legal_name: "Acct Name"
+      email: "E-mail Addr"
+      phone: "Phone No"
+      country: "Ctry"
+      industry: "Vertical"
+      created_at: "Created"
+      status: "Acct Status"
+    extras: {"Owner Rep": person, "Notes": note}
+    options: {id_format: "CUST-{n:05d}", date_format: "%m/%d/%Y", alt_date_format: "%d.%m.%Y", status_style: words, country_style: mixed}
+  billing:
+    format: json
+    headers:
+      invoice_id: "id"
+      customer_ref: "customer.ref"
+      amount_cents: "amt"
+      currency: "ccy"
+      issued_at: "inv_dt"
+      due_at: "due"
+      status: "state"
+    extras: {"memo": note}
+    options: {customer_ref_format: "{n}", amount_style: major_string, issued_style: epoch, due_style: iso}
+  support:
+    format: xlsx
+    headers:
+      ticket_id: "Ticket No"
+      customer_ref: "Requester Email"
+      opened_at: "Opened"
+      closed_at: "Closed"
+      priority: "Prio"
+      category: "Topic"
+      status: "Status"
+    extras: {"Agent": person}
+    options: {priority_style: mixed, banner: true}
+expected_transforms:
+  billing:
+    amt: {name: to_cents, args: {unit: major}}
+    inv_dt: {name: parse_epoch}

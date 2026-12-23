@@ -1,0 +1,106 @@
+{
+  "scenario": "drifted_v2",
+  "description": "Three weeks after go-live the customer changes their CRM export: \"E-mail Addr\" is renamed, the country column is dropped, \"Created\" switches to epoch seconds, and a new \"Plan Tier\" column appears. Used to evaluate drift detection against the approved baseline mapping.",
+  "files": {
+    "crm": "crm_customers.csv"
+  },
+  "mappings": {
+    "crm": {
+      "Cust #": "source_customer_id",
+      "Acct Name": "legal_name",
+      "Email Address": "email",
+      "Phone No": "phone",
+      "Vertical": "industry",
+      "Created": "created_at",
+      "Acct Status": "status",
+      "Owner Rep": null,
+      "Notes": null,
+      "Plan Tier": null
+    }
+  },
+  "expected_transforms": {},
+  "expected_drift": {
+    "crm": {
+      "renamed": [
+        [
+          "E-mail Addr",
+          "Email Address"
+        ]
+      ],
+      "removed": [
+        "Ctry"
+      ],
+      "type_changed": [
+        "Created"
+      ],
+      "added": [
+        "Plan Tier"
+      ],
+      "blocking": true
+    }
+  },
+  "drift_of": "baseline",
+  "defects": [
+    {
+      "source": "crm",
+      "row": 22,
+      "defect_type": "missing_required",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 56,
+      "defect_type": "missing_required",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 20,
+      "defect_type": "missing_required",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 13,
+      "defect_type": "invalid_email",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 52,
+      "defect_type": "invalid_email",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 61,
+      "defect_type": "duplicate_exact",
+      "field": null,
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 62,
+      "defect_type": "duplicate_exact",
+      "field": null,
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 63,
+      "defect_type": "duplicate_conflict",
+      "field": "legal_name",
+      "detail": ""
+    }
+  ],
+  "counts": {
+    "customers": 60,
+    "invoices": 177,
+    "tickets": 125
+  }
+}

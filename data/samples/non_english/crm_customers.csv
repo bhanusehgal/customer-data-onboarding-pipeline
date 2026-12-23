@@ -1,0 +1,64 @@
+Kundennummer,Firmenname,E-Mail-Adresse,Telefon,Land,Branche,Erstellt am,Kundenstatus,Betreuer,Bemerkung
+KD-00001,Gringotts Corp,billing@gringottscorp.com,3834355070,France,Healthcare,12.05.2022,Churned,Tom Wei,VIP
+KD-00002,Gekko Corp,,(917) 751-2471,India,Energy,02.11.2022,Active,Tom Khan,
+KD-00003,Massive Dynamic Partners,billing@massivedynamicpartners.com,5825974483,France,Healthcare,12.06.2023,Active,Fatima Martin,renewal Q3
+KD-00004,Dunder Partners,billing@dunderpartners.com,+19337412438,Netherlands,Energy,19.06.2019,Active,Li Rossi,migrated 2022
+KD-00005,Soylent BV,billing@soylentbv.com,(408) 571-9754,United States,Retail,20.05.2021,Active,Tom Haddad,
+KD-00006,Massive Dynamic SA,billing@massivedynamicsa.com,(332) 421-3634,United States,Energy,02.01.2021,Active,Omar Patel,
+KD-00007,Aperture GmbH,billing@aperturegmbh.com,+12233758761,United States,Insurance,13.08.2019,Active,Lucas Khan,
+KD-00008,Blue Sun LLC,billing@bluesunllc.com,(832) 205-7243,Germany,Manufacturing,09/13/2020,Active,Omar Garcia,
+KD-00009,Hooli Inc,billing@hooliinc.com,(463) 758-7620,France,Healthcare,26.06.2021,Active,Raj Nguyen,
+KD-00010,Pied Piper Inc,billing@piedpiperinc.com,(935) 814-3464,Germany,Insurance,21.02.2023,Active,Chloe Garcia,migrated 2022
+KD-00011,Stark Holdings,billing@starkholdings.com,(619) 349-4400,Germany,Manufacturing,30.12.2019,Churned,Anna Berg,
+KD-00012,Dunder Holdings,billing@dunderholdings.com,+15703902186,United Kingdom,SaaS,23.10.2023,Active,Lucas Rossi,
+KD-00013,Cyberdyne Ltd,billing@cyberdyneltd.com,(544) 608-7323,Canada,Insurance,28.03.2021,Churned,Li Doe,call before invoicing
+KD-00014,Initech GmbH,billing@initechgmbh.com,(938) 608-8274,United States,Logistics,02.02.2021,Active,Chloe Nguyen,renewal Q3
+KD-00015,Vandelay Holdings,,+19049386143,United Kingdom,Logistics,26.11.2023,Churned,Raj Garcia,
+KD-00016,Virtucon Ltd,billing@virtuconltd.com,+16489692312,Canada,Energy,29.08.2020,Active,Chloe Berg,
+KD-00017,Initech BV,billing@initechbv.com,+15286889736,Spain,Healthcare,03.11.2022,Prospect,Maria Doe,call before invoicing
+KD-00018,Monarch Holdings,billing@monarchholdings.com,+18253635625,Canada,Insurance,10.09.2022,Active,Maria Haddad,call before invoicing
+KD-00019,Virtucon SA,billing@virtuconsa.com,(544) 402-6658,France,Fintech,02/16/2021,Active,Raj Martin,renewal Q3
+KD-00020,Tyrell Ltd,billing@tyrellltd.com,8554677827,Germany,Logistics,05.06.2023,Active,Chloe Haddad,
+KD-00021,Virtucon Corp,billing@virtuconcorp.com,(713) 744-4317,United States,Fintech,19.08.2019,Active,Anna Silva,call before invoicing
+KD-00022,Gekko GmbH,billing@gekkogmbh.com,(654) 410-5323,India,Insurance,27.05.2023,Active,Li Martin,call before invoicing
+KD-00023,Blue Sun Partners,billing@bluesunpartners.com,+14944051337,Singapore,Retail,24.04.2023,Churned,Kenji Berg,
+KD-00024,Nakatomi Inc,billing@nakatomiinc.com,5065785836,United States,Logistics,03.05.2021,Churned,Omar Martin,see SF case
+KD-00025,Gringotts GmbH,billing@gringottsgmbh.com,+15363313140,Spain,Energy,01.08.2021,Churned,Omar Doe,call before invoicing
+KD-00026,Duff Corp,billing@duffcorp.com,9323836895,Canada,SaaS,24.02.2022,Active,Li Silva,see SF case
+KD-00027,Nakatomi Corp,billing@nakatomicorp.com,+16907868804,Narnia,Healthcare,21.08.2023,Prospect,Kenji Rossi,call before invoicing
+KD-00028,Vandelay SA,billing@vandelaysa.com,3175379095,India,Retail,01.02.2019,Active,Sofia Nguyen,
+KD-00029,Acme Partners,billing@acmepartners.com,+18482126227,India,Insurance,17.07.2020,Active,Kenji Wei,VIP
+KD-00030,Gringotts Inc,billing@gringottsinc.com,(723) 435-5786,United States,Healthcare,02.12.2020,Churned,Chloe Doe,see SF case
+KD-00031,Vandelay Ltd,billing@vandelayltd.com,(375) 479-5513,United Kingdom,Manufacturing,19.09.2021,Active,Li Berg,renewal Q3
+KD-00032,Prestige BV,billing@prestigebv.com,(562) 868-9764,Germany,Retail,04.05.2031,Active,Jane Patel,see SF case
+KD-00033,Bluth GmbH,billing@bluthgmbh.com,(288) 233-9400,Germany,Insurance,21.01.2022,Active,Li Berg,renewal Q3
+KD-00034,Vandelay Partners,billing@vandelaypartners.com,8253646572,Narnia,Fintech,07.04.2023,Churned,Kenji Sato,migrated 2022
+KD-00035,Monarch Ltd,billing@monarchltd.com,(956) 313-3401,Spain,Energy,03.01.2020,Active,Tom Patel,
+KD-00036,Gekko Inc,billing@gekkoinc.com,(898) 299-4856,France,Energy,10.02.2021,Active,Sofia Doe,
+KD-00037,Dunder LLC,billing@dunderllc.com,+13709928273,Germany,Manufacturing,28.11.2023,Active,Raj Patel,VIP
+KD-00038,Globex Partners,billing@globexpartners.com,5073623174,Canada,Fintech,11.02.2019,Churned,Omar Garcia,see SF case
+KD-00039,Tyrell Holdings,,(637) 274-1660,United Kingdom,Manufacturing,05.10.2021,Active,Tom Wei,see SF case
+KD-00040,Cyberdyne Group,billing@cyberdynegroup.com,(235) 585-5434,Netherlands,Logistics,08.07.2023,Active,Kenji Silva,
+KD-00041,Virtucon Inc,billing@virtuconinc.com,6096299393,Spain,Logistics,02/16/2023,Active,Omar Haddad,VIP
+KD-00042,Globex Ltd,billing at globexltd.com,(466) 367-2539,France,Insurance,19.08.2022,Active,Anna Haddad,VIP
+KD-00043,Bluth Ltd,billing@bluthltd.com,8445072003,Germany,SaaS,04.01.2020,Active,Raj Nguyen,call before invoicing
+KD-00044,Stark Inc,billing@starkinc.com,+16056562212,United States,Healthcare,27.10.2021,Active,Omar Garcia,see SF case
+KD-00045,Monarch GmbH,billing at monarchgmbh.com,2935789224,Australia,Healthcare,07.06.2022,Active,Li Garcia,migrated 2022
+KD-00046,Pied Piper Ltd,billing@piedpiperltd.com,8264063843,United Kingdom,Healthcare,12.06.2021,Active,Kenji Haddad,
+KD-00047,Wayne Holdings,billing@wayneholdings.com,(728) 888-9265,Germany,Retail,27.08.2022,Active,Jane Wei,
+KD-00048,Vandelay Corp,billing@vandelaycorp.com,+17742744958,Canada,SaaS,09.12.2021,Active,Sofia Garcia,
+KD-00049,Cyberdyne SA,billing@cyberdynesa.com,(842) 230-1626,France,Insurance,18.07.2019,Active,Li Khan,migrated 2022
+KD-00050,Ollivander Inc,billing@ollivanderinc.com,4748875176,Spain,Fintech,15.01.2020,Active,Lucas Nguyen,VIP
+KD-00051,Hooli Group,billing@hooligroup.com,(552) 598-3331,United Kingdom,SaaS,23.11.2019,Active,Li Doe,
+KD-00052,Oscorp Inc,billing@oscorpinc.com,(437) 344-2283,United States,Insurance,27.12.2020,Active,Tom Martin,renewal Q3
+KD-00053,Krusty Corp,billing@krustycorp.com,3579982213,France,Fintech,07.01.2022,Active,Sofia Garcia,
+KD-00054,Vandelay Group,billing@vandelaygroup.com,+19782721012,Singapore,Insurance,08.06.2020,Active,Anna Martin,
+KD-00055,Initech Group,billing@initechgroup.com,7715845306,Australia,Manufacturing,17.05.2021,Active,Maria Martin,call before invoicing
+KD-00056,Vandelay LLC,billing@vandelayllc.com,(473) 533-2678,United States,SaaS,25.03.2020,Churned,Chloe Doe,VIP
+KD-00057,Massive Dynamic Ltd,billing@massivedynamicltd.com,(881) 655-9552,France,Fintech,24.06.2021,Active,Tom Nguyen,migrated 2022
+KD-00058,Initech Corp,billing@initechcorp.com,2184899096,United Kingdom,Energy,19.02.2023,Active,Raj Haddad,call before invoicing
+KD-00059,Aperture Ltd,billing@apertureltd.com,7473085694,Singapore,Insurance,21.11.2022,Churned,Maria Doe,migrated 2022
+KD-00060,Nakatomi Holdings,billing@nakatomiholdings.com,+17015462394,Australia,Fintech,02.03.2023,Active,Chloe Silva,
+KD-00038,Globex Partners,billing@globexpartners.com,5073623174,Canada,Fintech,11.02.2019,Churned,Omar Garcia,see SF case
+KD-00010,Pied Piper Inc,billing@piedpiperinc.com,(935) 814-3464,Germany,Insurance,21.02.2023,Active,Chloe Garcia,migrated 2022
+KD-00036,Gekko Inc (old),billing@gekkoinc.com,(898) 299-4856,France,Energy,10.02.2021,Active,Sofia Doe,

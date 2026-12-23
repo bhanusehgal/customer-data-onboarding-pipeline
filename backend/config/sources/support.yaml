@@ -1,0 +1,10 @@
+# Support platform export delivered as an Excel workbook.
+name: support
+display_name: Support desk (XLSX export)
+entity: support_ticket
+connector:
+  type: xlsx
+  options:
+    sheet: 0
+    header_detection: auto   # the export has a banner row above the header
+load_order: 3

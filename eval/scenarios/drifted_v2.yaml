@@ -1,0 +1,28 @@
+name: drifted_v2
+description: >
+  Three weeks after go-live the customer changes their CRM export: "E-mail Addr" is
+  renamed, the country column is dropped, "Created" switches to epoch seconds, and
+  a new "Plan Tier" column appears. Used to evaluate drift detection against the
+  approved baseline mapping.
+seed: 42
+drift_of: baseline
+sources:
+  crm:
+    format: csv
+    headers:
+      source_customer_id: "Cust #"
+      legal_name: "Acct Name"
+      email: "Email Address"
+      phone: "Phone No"
+      industry: "Vertical"
+      created_at: "Created"
+      status: "Acct Status"
+    extras: {"Owner Rep": person, "Notes": note, "Plan Tier": tier}
+    options: {id_format: "CUST-{n:05d}", date_format: epoch, alt_date_format: "%d.%m.%Y", status_style: words, country_style: mixed}
+expected_drift:
+  crm:
+    renamed: [["E-mail Addr", "Email Address"]]
+    removed: ["Ctry"]
+    type_changed: ["Created"]
+    added: ["Plan Tier"]
+    blocking: true

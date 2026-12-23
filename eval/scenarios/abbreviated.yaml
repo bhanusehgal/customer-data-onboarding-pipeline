@@ -1,0 +1,46 @@
+name: abbreviated
+description: >
+  Terse, abbreviated column names exported from a legacy system, amounts already in
+  cents as integers, ISO dates in billing, and a P1-P4 priority scale in support.
+seed: 7
+sources:
+  crm:
+    format: csv
+    headers:
+      source_customer_id: "cid"
+      legal_name: "nm"
+      email: "eml"
+      phone: "ph"
+      country: "cc"
+      industry: "ind"
+      created_at: "crt_dt"
+      status: "sts"
+    extras: {"own": person, "rmk": note}
+    options: {id_format: "C{n:04d}", date_format: "%Y-%m-%d", alt_date_format: "%d/%m/%Y", status_style: letters, country_style: codes}
+  billing:
+    format: json
+    headers:
+      invoice_id: "inv_no"
+      customer_ref: "cust_no"
+      amount_cents: "amt_c"
+      currency: "cur"
+      issued_at: "iss_dt"
+      due_at: "due_dt"
+      status: "pay_sts"
+    extras: {}
+    options: {customer_ref_format: "C{n:04d}", amount_style: minor_int, issued_style: iso, due_style: iso}
+  support:
+    format: xlsx
+    headers:
+      ticket_id: "tkt"
+      customer_ref: "req_eml"
+      opened_at: "opn"
+      closed_at: "cls"
+      priority: "prio"
+      category: "cat"
+      status: "sts"
+    extras: {}
+    options: {priority_style: p_scale, banner: false}
+expected_transforms:
+  billing:
+    amt_c: {name: to_cents, args: {unit: minor}}

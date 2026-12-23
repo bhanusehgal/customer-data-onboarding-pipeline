@@ -1,0 +1,47 @@
+name: non_english
+description: >
+  A European customer: German CRM headers with day-first dates, a Spanish billing
+  system and Spanish support exports. Name matching alone struggles here; this is
+  where the model's language understanding should pay off.
+seed: 99
+sources:
+  crm:
+    format: csv
+    headers:
+      source_customer_id: "Kundennummer"
+      legal_name: "Firmenname"
+      email: "E-Mail-Adresse"
+      phone: "Telefon"
+      country: "Land"
+      industry: "Branche"
+      created_at: "Erstellt am"
+      status: "Kundenstatus"
+    extras: {"Betreuer": person, "Bemerkung": note}
+    options: {id_format: "KD-{n:05d}", date_format: "%d.%m.%Y", alt_date_format: "%m/%d/%Y", status_style: words, country_style: names}
+  billing:
+    format: json
+    headers:
+      invoice_id: "factura"
+      customer_ref: "cliente"
+      amount_cents: "importe"
+      currency: "moneda"
+      issued_at: "fecha_emision"
+      due_at: "vencimiento"
+      status: "estado"
+    extras: {"concepto": note}
+    options: {customer_ref_format: "KD-{n:05d}", amount_style: major_string, issued_style: iso, due_style: iso}
+  support:
+    format: xlsx
+    headers:
+      ticket_id: "n_ticket"
+      customer_ref: "correo_solicitante"
+      opened_at: "abierto"
+      closed_at: "cerrado"
+      priority: "prioridad"
+      category: "tema"
+      status: "estado_ticket"
+    extras: {"agente": person}
+    options: {priority_style: words, banner: true}
+expected_transforms:
+  billing:
+    importe: {name: to_cents, args: {unit: major}}
