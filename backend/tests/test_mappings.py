@@ -50,3 +50,10 @@ def test_duplicate_targets_rejected(client):
     r = client.patch(f"/api/mappings/{spec['id']}", json={"fields": [
         {"source_column": a, "target_field": "email"}, {"source_column": b, "target_field": "email"}]})
     assert r.status_code == 422
+
+
+def test_force_approval_is_recorded(client):
+    _, spec = _propose(client)
+    r = client.post(f"/api/mappings/{spec['id']}/approve", json={"approved_by": "lead", "force": True})
+    assert r.status_code == 200
+    assert "Force-approved by lead" in r.json()["notes"]

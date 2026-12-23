@@ -30,7 +30,8 @@ def create_app() -> FastAPI:
 
     @asynccontextmanager
     async def lifespan(_: FastAPI):
-        db.create_all()
+        if settings.auto_create_schema:
+            db.create_all()
         settings.upload_dir.mkdir(parents=True, exist_ok=True)
         log.info("startup", env=settings.env, mapper_mode=settings.mapper_mode, db=settings.db_url.split("://")[0])
         yield

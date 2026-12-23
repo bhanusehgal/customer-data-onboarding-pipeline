@@ -18,6 +18,8 @@ class Settings(BaseSettings):
     db_url: str = f"sqlite:///{(BACKEND_DIR / 'onboarding.db').as_posix()}"
     config_dir: Path = BACKEND_DIR / "config"
     upload_dir: Path = BACKEND_DIR / "uploads"
+    # Sample env: create tables on startup. Production: run `alembic upgrade head` and set this false.
+    auto_create_schema: bool = True
 
     # Mapping: heuristic (offline, deterministic), llm (Claude only), hybrid (both, merged)
     mapper_mode: Literal["heuristic", "llm", "hybrid"] = "hybrid"

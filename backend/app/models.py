@@ -1,6 +1,6 @@
 """ORM models. Canonical data is stored as JSON documents keyed by (entity, natural_key),
 so extending the canonical schema is a config change rather than a table migration
-(see docs/adr/0002-sqlite-to-postgres.md)."""
+(see docs/adr/0002-storage.md)."""
 from __future__ import annotations
 
 import uuid

@@ -1,0 +1,45 @@
+# Production-shaped local stack: Postgres + API + portal. `docker compose up --build`, then open http://localhost:8080
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: onboarding
+      POSTGRES_USER: onboarding
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-onboarding}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U onboarding"]
+      interval: 5s
+      retries: 10
+
+  migrate:
+    build: .
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      DB_URL: postgresql+psycopg://onboarding:${POSTGRES_PASSWORD:-onboarding}@db:5432/onboarding
+    depends_on:
+      db: {condition: service_healthy}
+
+  api:
+    build: .
+    env_file: [{path: .env, required: false}]
+    environment:
+      ENV: dev
+      DB_URL: postgresql+psycopg://onboarding:${POSTGRES_PASSWORD:-onboarding}@db:5432/onboarding
+      AUTO_CREATE_SCHEMA: "false"
+      UPLOAD_DIR: /srv/backend/uploads
+      CORS_ORIGINS: http://localhost:8080
+      BILLING_API_BASE_URL: http://127.0.0.1:8000
+    volumes: [uploads:/srv/backend/uploads]
+    ports: ["8000:8000"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+
+  portal:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on: [api]
+
+volumes:
+  pgdata:
+  uploads:

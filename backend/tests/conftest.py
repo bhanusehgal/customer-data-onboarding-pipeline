@@ -17,7 +17,7 @@ sys.path.insert(0, str(REPO))  # for data.generator
 import pytest  # noqa: E402
 from fastapi.testclient import TestClient  # noqa: E402
 
-from app import db  # noqa: E402
+from app import db, models  # noqa: E402,F401  (models registers the tables)
 from app.config import get_settings  # noqa: E402
 from app.mock_api import billing  # noqa: E402
 
@@ -26,7 +26,11 @@ SAMPLES = REPO / "data" / "samples"
 
 @pytest.fixture()
 def engine(tmp_path):
-    eng = db.init_engine(f"sqlite:///{(tmp_path / 'test.db').as_posix()}")
+    # TEST_DB_URL runs the suite against another database (CI uses Postgres); each test starts empty.
+    url = os.environ.get("TEST_DB_URL")
+    eng = db.init_engine(url or f"sqlite:///{(tmp_path / 'test.db').as_posix()}")
+    if url:
+        db.Base.metadata.drop_all(eng)
     db.create_all()
     yield eng
     eng.dispose()

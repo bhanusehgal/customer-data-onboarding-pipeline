@@ -1,0 +1,11 @@
+**/.venv
+**/__pycache__
+**/*.egg-info
+**/node_modules
+**/dist
+backend/onboarding.db*
+backend/uploads
+.env
+.git
+eval/build
+docs/images

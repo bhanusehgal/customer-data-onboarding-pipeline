@@ -62,3 +62,13 @@ def test_shipped_rules_compile():
 
     compiled = compile_rules(load_business_rules())
     assert {"invoice", "support_ticket", "customer"} <= set(compiled)
+
+
+def test_every_configured_rule_compiles_and_targets_a_real_entity():
+    from app.catalog import load_business_rules
+
+    rules = load_business_rules()
+    compiled = compile_rules(rules)
+    entities = load_canonical_schema().entities
+    assert sum(len(v) for v in compiled.values()) == len(rules)
+    assert set(compiled) <= set(entities)

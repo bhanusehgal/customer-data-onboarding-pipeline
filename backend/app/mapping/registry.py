@@ -1,6 +1,7 @@
 """Versioned mapping specs: drafts are editable, approved versions are immutable."""
 from __future__ import annotations
 
+import json
 from typing import Any
 
 from sqlalchemy import func, select
@@ -107,6 +108,9 @@ def approve(session: Session, spec: MappingSpec, approved_by: str, force: bool =
     problems = approval_problems(spec)
     if problems and not force:
         raise MappingError("Mapping cannot be approved yet", 422, problems)
+    if problems:  # forced: keep an audit trail of what was overridden
+        override = f"Force-approved by {approved_by} despite: {json.dumps(problems, default=str)}"
+        spec.notes = f"{spec.notes}\n{override}" if spec.notes else override
     for f in spec.fields:
         if f.get("status") == "proposed":
             f["status"] = "accepted"

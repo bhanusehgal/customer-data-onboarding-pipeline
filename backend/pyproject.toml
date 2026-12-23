@@ -24,6 +24,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.2", "ruff>=0.5"]
+postgres = ["psycopg[binary]>=3.2"]
 
 [build-system]
 requires = ["setuptools>=69"]
@@ -43,3 +44,7 @@ target-version = "py311"
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
 ignore = ["E501", "B008"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "data"]
+known-third-party = ["alembic"]
