@@ -217,8 +217,8 @@ def propose(profile: dict[str, Any], entity: EntityDef, threshold: float = 0.75)
             reasons.append("transform needs a decision")
         confidence = round(max(0.0, combined - (0.1 if reasons else 0.0)), 3)
         needs_review = confidence < threshold or bool(reasons)
+        # transform notes are returned separately (shown as notes), not repeated in the rationale
         rationale = (f"Header '{c}' ~ '{target}' (name match {ns:.0%}); values fit type '{f.type}' ({tys:.0%})."
-                     + (" " + "; ".join(notes) + "." if notes else "")
                      + (" Review: " + "; ".join(reasons) + "." if reasons else ""))
         proposals.append({
             "source_column": c, "target_field": target, "transform": spec, "confidence": confidence,
