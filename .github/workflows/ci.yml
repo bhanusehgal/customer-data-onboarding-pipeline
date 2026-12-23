@@ -22,8 +22,9 @@ jobs:
         run: DB_URL=sqlite:///ci.db alembic upgrade head && DB_URL=sqlite:///ci.db alembic check
       - name: Evaluation smoke run (fails below 90% mapping accuracy or validation coverage)
         run: python ../eval/run_eval.py --quick
-      - name: Generated samples are reproducible
-        run: python ../data/generator/generate.py --scenario all && git diff --exit-code -- ../data ':!*.xlsx'
+      - name: Generated samples are reproducible (text files; XLSX bytes vary by openpyxl build)
+        working-directory: .
+        run: python data/generator/generate.py --scenario all && git diff --exit-code -- data ':(exclude)*.xlsx'
 
   backend-postgres:
     runs-on: ubuntu-latest

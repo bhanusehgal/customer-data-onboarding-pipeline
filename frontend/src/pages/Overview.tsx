@@ -42,7 +42,7 @@ function SourceCard({ s }: { s: SourceInfo }) {
           onDragLeave={() => setOver(false)}
           onDrop={(e) => { e.preventDefault(); setOver(false); const f = e.dataTransfer.files[0]; if (f) ingest.mutate(f) }}
         >
-          <input ref={input} type="file" accept=".csv,.xlsx,.json" onChange={(e) => { const f = e.target.files?.[0]; if (f) ingest.mutate(f); e.target.value = '' }} />
+          <input ref={input} type="file" accept=".csv,.xlsx,.json,.jsonl,.ndjson" onChange={(e) => { const f = e.target.files?.[0]; if (f) ingest.mutate(f); e.target.value = '' }} />
           {ingest.isPending ? 'Uploading...' : <>Drop a {s.connector.toUpperCase()} export here or <u>browse</u></>}
         </label>
       )}
