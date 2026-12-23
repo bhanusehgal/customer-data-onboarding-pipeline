@@ -393,7 +393,24 @@ def write_xlsx(path: Path, columns: list[str], rows: list[dict], banner: bool) -
     ws.append(columns)
     for r in rows:
         ws.append([r.get(c) for c in columns])
-    wb.save(path)
+    # fixed document timestamps, so regenerating produces byte-identical files
+    import io
+    import zipfile
+
+    fixed = datetime(2024, 11, 2, 9, 0, 0)
+    wb.properties.created = wb.properties.modified = fixed
+    buf = io.BytesIO()
+    wb.save(buf)
+    src = zipfile.ZipFile(io.BytesIO(buf.getvalue()))
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as out:
+        for info in src.infolist():
+            data = src.read(info.filename)
+            if info.filename == "docProps/core.xml":
+                import re
+                data = re.sub(rb"(<dcterms:modified[^>]*>)[^<]*", rb"\g<1>2024-11-02T09:00:00Z", data)
+            zi = zipfile.ZipInfo(info.filename, date_time=(2024, 11, 2, 9, 0, 0))
+            zi.compress_type = zipfile.ZIP_DEFLATED
+            out.writestr(zi, data)
 
 
 def generate(scenario_name: str, out_dir: Path, gt_dir: Path, inject: bool = True) -> dict[str, Any]:

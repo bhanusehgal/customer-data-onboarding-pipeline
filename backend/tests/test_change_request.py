@@ -30,3 +30,12 @@ def test_existing_sources_unaffected(client):
     # The original CRM export (no Plan Tier column) still onboards exactly as before.
     r = onboard(client, "crm", SAMPLES / "crm_customers.csv")
     assert r["loaded"] == 49 and r["quarantined"] == 14
+
+
+def test_new_crm_column_is_non_blocking_drift(client):
+    onboard(client, "crm", SAMPLES / "crm_customers.csv")
+    run = upload(client, "crm", CR / "crm_customers.csv").json()
+    assert run["drift"]["detected"] and not run["drift"]["blocking"]
+    assert run["drift"]["added"] == ["Plan Tier"]
+    # the approved v1 mapping can still run on the new export
+    assert client.post(f"/api/runs/{run['id']}/execute").status_code == 200
