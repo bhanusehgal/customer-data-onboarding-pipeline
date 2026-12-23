@@ -65,8 +65,8 @@ either: canonical records are JSON documents keyed by `(entity, natural_key)`
 1. The CRM's next export includes `Plan Tier`. Drift detection reports it as an *added
    column*, which is **not blocking**: the approved v1 mapping still covers every required
    field, so loads keep running while the new column is ignored.
-2. An analyst proposes CRM mapping **v2**. Fields that are unchanged keep their transforms,
-   `Plan Tier → contract_tier` is proposed, and the portal shows the v1 → v2 diff. Once
+2. An analyst proposes CRM mapping **v2** from the new export. `Plan Tier → contract_tier` is proposed
+   (with a `map_enum` transform), and the portal shows the v1 → v2 diff, so the review focuses on what changed. Once
    approved, v2 is used from the next run onward, and every run records which version it used.
 3. The usage source is onboarded like any other: upload, profile, propose, review, approve, run.
 
