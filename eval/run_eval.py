@@ -60,6 +60,9 @@ EXPECTED_RULES = {
     "dates_swapped": {"INVOICE_DUE_AFTER_ISSUE", "TICKET_CLOSED_AFTER_OPENED"},
     "invalid_enum": {"TRANSFORM_FAILED"},
     "identity_domain_only": {"IDENTITY_DOMAIN_MATCH"},
+    # change request CR-1
+    "plan_violation": {"USAGE_PLAN_ALLOWS_API"},
+    "negative_quantity": {"USAGE_QUANTITY_POSITIVE"},
 }
 # Assumptions for the reviewer-time estimate (stated in the report).
 MIN_PER_MAPPING_DECISION = 1.0
@@ -395,7 +398,7 @@ def to_markdown(report: dict[str, Any]) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--modes", default="heuristic", help="comma list of heuristic,llm,hybrid")
-    ap.add_argument("--scenarios", default="baseline,abbreviated,non_english,ambiguous")
+    ap.add_argument("--scenarios", default="baseline,abbreviated,non_english,ambiguous,change_request")
     ap.add_argument("--no-drift", action="store_true")
     ap.add_argument("--quick", action="store_true", help="single scenario smoke run (CI)")
     ap.add_argument("--archive", action="store_true", help="also keep a timestamped copy of the report")

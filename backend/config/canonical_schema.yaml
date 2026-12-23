@@ -52,6 +52,16 @@ entities:
           active: [active, live, customer, current, a]
           churned: [churned, cancelled, canceled, inactive, lost, former, c]
           prospect: [prospect, lead, trial, pending, p]
+      contract_tier:
+        type: enum
+        required: false
+        description: Commercial plan the customer is on (added by change request CR-1).
+        synonyms: [plan, tier, plan tier, subscription, subscription tier, contract tier, package, edition]
+        values: [starter, growth, enterprise]
+        value_synonyms:
+          starter: [starter, basic, free, s]
+          growth: [growth, pro, professional, business, g]
+          enterprise: [enterprise, ent, premium, e]
 
   invoice:
     description: A billing invoice issued to a customer.
@@ -147,3 +157,38 @@ entities:
           pending: [pending, waiting, on hold, awaiting customer]
           solved: [solved, resolved, fixed, done]
           closed: [closed, archived, complete]
+
+  usage_event:
+    description: A product usage event (added by change request CR-1).
+    natural_key: [event_id]
+    fields:
+      event_id:
+        type: string
+        required: true
+        description: Unique event identifier.
+        synonyms: [event id, id, uuid, event uuid]
+      customer_ref:
+        type: customer_ref
+        required: true
+        description: Reference to the customer; resolved by identity resolution.
+        synonyms: [account, account id, customer, customer id, tenant, org id, acct]
+      event_type:
+        type: enum
+        required: true
+        description: What happened.
+        values: [api_call, export, seat_added, login]
+        value_synonyms:
+          api_call: [api_call, api call, api, request]
+          export: [export, download, data_export]
+          seat_added: [seat_added, seat added, user_added, new seat]
+          login: [login, sign_in, signin]
+      occurred_at:
+        type: datetime
+        required: true
+        description: When the event happened.
+        synonyms: [timestamp, ts, time, event time, occurred, created at]
+      quantity:
+        type: integer
+        required: true
+        description: Units consumed (calls, seats, exports).
+        synonyms: [qty, count, units, amount, volume]

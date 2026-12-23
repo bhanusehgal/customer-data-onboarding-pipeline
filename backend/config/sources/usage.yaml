@@ -1,0 +1,8 @@
+# Change request (mid-project): product usage events, delivered as JSON Lines.
+name: usage
+display_name: Product usage (JSONL events)
+entity: usage_event
+connector:
+  type: jsonl
+  options: {}
+load_order: 4

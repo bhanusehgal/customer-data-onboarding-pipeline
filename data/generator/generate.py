@@ -27,7 +27,8 @@ import yaml
 REPO = Path(__file__).resolve().parents[2]
 SCENARIO_DIR = REPO / "eval" / "scenarios"
 
-FILE_NAMES = {"crm": "crm_customers.csv", "billing": "billing_invoices.json", "support": "support_tickets.xlsx"}
+FILE_NAMES = {"crm": "crm_customers.csv", "billing": "billing_invoices.json", "support": "support_tickets.xlsx",
+              "usage": "usage_events.jsonl"}
 
 PREFIXES = ["Acme", "Globex", "Initech", "Umbrella", "Stark", "Wayne", "Hooli", "Vandelay", "Soylent", "Tyrell",
             "Cyberdyne", "Wonka", "Gringotts", "Monarch", "Oscorp", "Pied Piper", "Aperture", "Black Mesa",
@@ -184,6 +185,7 @@ def render_crm(t: Truth, cfg: dict[str, Any], rng: random.Random, defects: list[
             "phone": rng.choice([c["phone"], f"({c['phone'][2:5]}) {c['phone'][5:8]}-{c['phone'][8:]}", c["phone"][2:]]),
             "country": country, "industry": c["industry"],
             "created_at": fmt_date(c["created_at"], o["date_format"]), "status": status_map[c["status"]],
+            "contract_tier": c["tier"].title(),
         }
         row = {h[k]: v for k, v in values.items() if k in h}
         for col, kind in cfg.get("extras", {}).items():
@@ -335,6 +337,42 @@ def render_support(t: Truth, cfg: dict[str, Any], rng: random.Random, defects: l
     return list(rows[0].keys()), rows
 
 
+# ---------------------------------------------------------------------- usage
+def render_usage(t: Truth, cfg: dict[str, Any], rng: random.Random, defects: list[Defect], inject: bool) -> list[dict]:
+    """Product usage events (change request CR-1), one JSON object per line."""
+    h, o = cfg["headers"], cfg["options"]
+    paying = [c for c in t.customers if c["tier"] != "starter" and c["status"] == "active"]
+    events: list[dict[str, Any]] = []
+    n = 0
+    for c in paying:
+        for _ in range(rng.randint(1, 4)):
+            n += 1
+            when = datetime(2024, 6, 1, tzinfo=UTC) + timedelta(minutes=rng.randint(0, 200_000))
+            etype = rng.choice(["api_call", "api_call", "export", "seat_added", "login"])
+            values = {"event_id": f"evt_{n:06d}", "customer_ref": o["customer_ref_format"].format(n=c["n"]),
+                      "event_type": etype, "occurred_at": int(when.timestamp() * 1000),
+                      "quantity": rng.randint(1, 500) if etype == "api_call" else 1}
+            rec: dict[str, Any] = {}
+            for k, v in values.items():
+                _set_nested(rec, h[k], v)
+            events.append(rec)
+    rng.shuffle(events)
+    if inject:
+        starters = [c for c in t.customers if c["tier"] == "starter"]
+        for c in rng.sample(starters, 3):
+            n += 1
+            rec = {}
+            for k, v in {"event_id": f"evt_{n:06d}", "customer_ref": o["customer_ref_format"].format(n=c["n"]),
+                         "event_type": "api_call", "occurred_at": 1725000000000, "quantity": 10}.items():
+                _set_nested(rec, h[k], v)
+            events.append(rec)
+            defects.append(Defect("usage", len(events), "plan_violation", "customer_ref"))
+        for i in rng.sample(range(len(events) - 3), 2):
+            _set_nested(events[i], h["quantity"], -5)
+            defects.append(Defect("usage", i + 1, "negative_quantity", "quantity"))
+    return events
+
+
 # ---------------------------------------------------------------------- writers
 def write_csv(path: Path, columns: list[str], rows: list[dict]) -> None:
     with path.open("w", newline="", encoding="utf-8") as fh:
@@ -383,6 +421,9 @@ def generate(scenario_name: str, out_dir: Path, gt_dir: Path, inject: bool = Tru
         elif source == "support":
             cols, rows = render_support(truth, cfg, random.Random(rng.random()), defects, inject)
             write_xlsx(path, cols, rows, cfg["options"].get("banner", False))
+        elif source == "usage":
+            events = render_usage(truth, cfg, random.Random(rng.random()), defects, inject)
+            path.write_text("\n".join(json.dumps(e) for e in events) + "\n", encoding="utf-8")
         files[source] = str(path)
 
     gt = {

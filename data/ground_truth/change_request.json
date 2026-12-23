@@ -1,0 +1,277 @@
+{
+  "scenario": "change_request",
+  "description": "Mid-project change request CR-1. The customer adds product usage events as a fourth source (JSON Lines, millisecond timestamps, nested account object), and the CRM export gains a \"Plan Tier\" column that feeds the new canonical field customer.contract_tier. Usage from starter-plan customers must be rejected.",
+  "files": {
+    "crm": "crm_customers.csv",
+    "billing": "billing_invoices.json",
+    "usage": "usage_events.jsonl"
+  },
+  "mappings": {
+    "crm": {
+      "Cust #": "source_customer_id",
+      "Acct Name": "legal_name",
+      "E-mail Addr": "email",
+      "Phone No": "phone",
+      "Ctry": "country",
+      "Vertical": "industry",
+      "Created": "created_at",
+      "Acct Status": "status",
+      "Plan Tier": "contract_tier",
+      "Owner Rep": null,
+      "Notes": null
+    },
+    "billing": {
+      "id": "invoice_id",
+      "customer.ref": "customer_ref",
+      "amt": "amount_cents",
+      "ccy": "currency",
+      "inv_dt": "issued_at",
+      "due": "due_at",
+      "state": "status",
+      "memo": null
+    },
+    "usage": {
+      "uuid": "event_id",
+      "account.id": "customer_ref",
+      "kind": "event_type",
+      "ts": "occurred_at",
+      "qty": "quantity"
+    }
+  },
+  "expected_transforms": {
+    "usage": {
+      "ts": {
+        "name": "parse_epoch",
+        "args": {
+          "unit": "ms"
+        }
+      }
+    }
+  },
+  "expected_drift": null,
+  "drift_of": null,
+  "defects": [
+    {
+      "source": "crm",
+      "row": 22,
+      "defect_type": "missing_required",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 56,
+      "defect_type": "missing_required",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 20,
+      "defect_type": "missing_required",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 13,
+      "defect_type": "invalid_email",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 52,
+      "defect_type": "invalid_email",
+      "field": "email",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 37,
+      "defect_type": "bad_date_format",
+      "field": "created_at",
+      "detail": "%d.%m.%Y"
+    },
+    {
+      "source": "crm",
+      "row": 19,
+      "defect_type": "bad_date_format",
+      "field": "created_at",
+      "detail": "%d.%m.%Y"
+    },
+    {
+      "source": "crm",
+      "row": 15,
+      "defect_type": "bad_date_format",
+      "field": "created_at",
+      "detail": "%d.%m.%Y"
+    },
+    {
+      "source": "crm",
+      "row": 29,
+      "defect_type": "invalid_country",
+      "field": "country",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 59,
+      "defect_type": "invalid_country",
+      "field": "country",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 7,
+      "defect_type": "future_date",
+      "field": "created_at",
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 61,
+      "defect_type": "duplicate_exact",
+      "field": null,
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 62,
+      "defect_type": "duplicate_exact",
+      "field": null,
+      "detail": ""
+    },
+    {
+      "source": "crm",
+      "row": 63,
+      "defect_type": "duplicate_conflict",
+      "field": "legal_name",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 29,
+      "defect_type": "orphan_reference",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 55,
+      "defect_type": "orphan_reference",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 156,
+      "defect_type": "orphan_reference",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 142,
+      "defect_type": "negative_amount",
+      "field": "amount_cents",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 37,
+      "defect_type": "negative_amount",
+      "field": "amount_cents",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 153,
+      "defect_type": "unparseable_amount",
+      "field": "amount_cents",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 49,
+      "defect_type": "unparseable_amount",
+      "field": "amount_cents",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 143,
+      "defect_type": "invalid_currency",
+      "field": "currency",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 50,
+      "defect_type": "invalid_currency",
+      "field": "currency",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 80,
+      "defect_type": "dates_swapped",
+      "field": "due_at",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 147,
+      "defect_type": "dates_swapped",
+      "field": "due_at",
+      "detail": ""
+    },
+    {
+      "source": "billing",
+      "row": 106,
+      "defect_type": "missing_required",
+      "field": "invoice_id",
+      "detail": ""
+    },
+    {
+      "source": "usage",
+      "row": 87,
+      "defect_type": "plan_violation",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "usage",
+      "row": 88,
+      "defect_type": "plan_violation",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "usage",
+      "row": 89,
+      "defect_type": "plan_violation",
+      "field": "customer_ref",
+      "detail": ""
+    },
+    {
+      "source": "usage",
+      "row": 5,
+      "defect_type": "negative_quantity",
+      "field": "quantity",
+      "detail": ""
+    },
+    {
+      "source": "usage",
+      "row": 40,
+      "defect_type": "negative_quantity",
+      "field": "quantity",
+      "detail": ""
+    }
+  ],
+  "counts": {
+    "customers": 60,
+    "invoices": 177,
+    "tickets": 125
+  }
+}

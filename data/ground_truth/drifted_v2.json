@@ -13,9 +13,9 @@
       "Vertical": "industry",
       "Created": "created_at",
       "Acct Status": "status",
+      "Plan Tier": "contract_tier",
       "Owner Rep": null,
-      "Notes": null,
-      "Plan Tier": null
+      "Notes": null
     }
   },
   "expected_transforms": {},

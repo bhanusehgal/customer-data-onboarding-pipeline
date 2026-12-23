@@ -60,3 +60,18 @@ def parse_json(content: bytes, options: dict[str, Any]) -> list[Record]:
     if not isinstance(data, list):
         raise ConnectorError("JSON must be a list of records")
     return [flatten(r) if isinstance(r, dict) else {"value": json_safe(r)} for r in data]
+
+
+@register_parser(".jsonl", ".ndjson")
+def parse_jsonl(content: bytes, options: dict[str, Any]) -> list[Record]:
+    """JSON Lines: one JSON object per line (blank lines skipped)."""
+    records = []
+    for n, line in enumerate(content.decode(options.get("encoding", "utf-8")).splitlines(), start=1):
+        if not line.strip():
+            continue
+        try:
+            obj = json.loads(line)
+        except json.JSONDecodeError as exc:
+            raise ConnectorError(f"Line {n} is not valid JSON: {exc.msg}") from exc
+        records.append(flatten(obj) if isinstance(obj, dict) else {"value": json_safe(obj)})
+    return records

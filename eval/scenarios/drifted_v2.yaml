@@ -17,7 +17,8 @@ sources:
       industry: "Vertical"
       created_at: "Created"
       status: "Acct Status"
-    extras: {"Owner Rep": person, "Notes": note, "Plan Tier": tier}
+      contract_tier: "Plan Tier"
+    extras: {"Owner Rep": person, "Notes": note}
     options: {id_format: "CUST-{n:05d}", date_format: epoch, alt_date_format: "%d.%m.%Y", status_style: words, country_style: mixed}
 expected_drift:
   crm:

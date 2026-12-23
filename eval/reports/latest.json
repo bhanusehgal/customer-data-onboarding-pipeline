@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:37:11.867989+00:00",
+  "generated_at": "2026-12-23T05:46:00.269289+00:00",
   "modes": [
     "heuristic"
   ],
@@ -423,8 +423,8 @@
         }
       },
       "onboarding": {
-        "wall_clock_s": 1.93,
-        "time_to_first_load_s": 1.49,
+        "wall_clock_s": 1.99,
+        "time_to_first_load_s": 1.56,
         "mapping_decisions": 3,
         "fixes_reviewed": 28,
         "manual_exceptions_left": 27,
@@ -838,8 +838,8 @@
         }
       },
       "onboarding": {
-        "wall_clock_s": 1.21,
-        "time_to_first_load_s": 0.74,
+        "wall_clock_s": 1.29,
+        "time_to_first_load_s": 0.76,
         "mapping_decisions": 4,
         "fixes_reviewed": 32,
         "manual_exceptions_left": 26,
@@ -1271,7 +1271,7 @@
         }
       },
       "onboarding": {
-        "wall_clock_s": 1.2,
+        "wall_clock_s": 1.23,
         "time_to_first_load_s": 0.78,
         "mapping_decisions": 19,
         "fixes_reviewed": 28,
@@ -1722,8 +1722,8 @@
         }
       },
       "onboarding": {
-        "wall_clock_s": 1.23,
-        "time_to_first_load_s": 0.79,
+        "wall_clock_s": 1.36,
+        "time_to_first_load_s": 0.88,
         "mapping_decisions": 9,
         "fixes_reviewed": 30,
         "manual_exceptions_left": 24,
@@ -1733,6 +1733,423 @@
         "customer": 54,
         "invoice": 157,
         "support_ticket": 99
+      },
+      "llm": []
+    },
+    {
+      "scenario": "change_request",
+      "mode": "heuristic",
+      "description": "Mid-project change request CR-1. The customer adds product usage events as a fourth source (JSON Lines, millisecond timestamps, nested account object), and the CRM export gains a \"Plan Tier\" column that feeds the new canonical field customer.contract_tier. Usage from starter-plan customers must be rejected.",
+      "mapping": {
+        "total": {
+          "columns": 24,
+          "correct": 24,
+          "flagged": 3,
+          "silent_errors": 0,
+          "wrong_flagged": 0,
+          "transform_checks": 1,
+          "transform_correct": 1,
+          "accuracy": 1.0
+        },
+        "by_source": {
+          "crm": {
+            "columns": 11,
+            "correct": 11,
+            "accuracy": 1.0,
+            "flagged": 2,
+            "wrong_flagged": 0,
+            "silent_errors": 0,
+            "transform_checks": 0,
+            "transform_correct": 0,
+            "details": [
+              {
+                "column": "Cust #",
+                "proposed": "source_customer_id",
+                "truth": "source_customer_id",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.989,
+                "transform_ok": null
+              },
+              {
+                "column": "Acct Name",
+                "proposed": "legal_name",
+                "truth": "legal_name",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.798,
+                "transform_ok": null
+              },
+              {
+                "column": "E-mail Addr",
+                "proposed": "email",
+                "truth": "email",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.985,
+                "transform_ok": null
+              },
+              {
+                "column": "Phone No",
+                "proposed": "phone",
+                "truth": "phone",
+                "correct": true,
+                "flagged": false,
+                "confidence": 1.0,
+                "transform_ok": null
+              },
+              {
+                "column": "Ctry",
+                "proposed": "country",
+                "truth": "country",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.986,
+                "transform_ok": null
+              },
+              {
+                "column": "Vertical",
+                "proposed": "industry",
+                "truth": "industry",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.798,
+                "transform_ok": null
+              },
+              {
+                "column": "Created",
+                "proposed": "created_at",
+                "truth": "created_at",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.979,
+                "transform_ok": null
+              },
+              {
+                "column": "Acct Status",
+                "proposed": "status",
+                "truth": "status",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.879,
+                "transform_ok": null
+              },
+              {
+                "column": "Plan Tier",
+                "proposed": "contract_tier",
+                "truth": "contract_tier",
+                "correct": true,
+                "flagged": false,
+                "confidence": 1.0,
+                "transform_ok": null
+              },
+              {
+                "column": "Owner Rep",
+                "proposed": null,
+                "truth": null,
+                "correct": true,
+                "flagged": true,
+                "confidence": 0.494,
+                "transform_ok": null
+              },
+              {
+                "column": "Notes",
+                "proposed": null,
+                "truth": null,
+                "correct": true,
+                "flagged": true,
+                "confidence": 0.558,
+                "transform_ok": null
+              }
+            ],
+            "mapper_mode": "heuristic",
+            "fallback_reason": null
+          },
+          "billing": {
+            "columns": 8,
+            "correct": 8,
+            "accuracy": 1.0,
+            "flagged": 0,
+            "wrong_flagged": 0,
+            "silent_errors": 0,
+            "transform_checks": 0,
+            "transform_correct": 0,
+            "details": [
+              {
+                "column": "id",
+                "proposed": "invoice_id",
+                "truth": "invoice_id",
+                "correct": true,
+                "flagged": false,
+                "confidence": 1.0,
+                "transform_ok": null
+              },
+              {
+                "column": "customer.ref",
+                "proposed": "customer_ref",
+                "truth": "customer_ref",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.933,
+                "transform_ok": null
+              },
+              {
+                "column": "amt",
+                "proposed": "amount_cents",
+                "truth": "amount_cents",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.95,
+                "transform_ok": null
+              },
+              {
+                "column": "ccy",
+                "proposed": "currency",
+                "truth": "currency",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.995,
+                "transform_ok": null
+              },
+              {
+                "column": "inv_dt",
+                "proposed": "issued_at",
+                "truth": "issued_at",
+                "correct": true,
+                "flagged": false,
+                "confidence": 1.0,
+                "transform_ok": null
+              },
+              {
+                "column": "due",
+                "proposed": "due_at",
+                "truth": "due_at",
+                "correct": true,
+                "flagged": false,
+                "confidence": 1.0,
+                "transform_ok": null
+              },
+              {
+                "column": "state",
+                "proposed": "status",
+                "truth": "status",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.85,
+                "transform_ok": null
+              },
+              {
+                "column": "memo",
+                "proposed": null,
+                "truth": null,
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.78,
+                "transform_ok": null
+              }
+            ],
+            "mapper_mode": "heuristic",
+            "fallback_reason": null
+          },
+          "usage": {
+            "columns": 5,
+            "correct": 5,
+            "accuracy": 1.0,
+            "flagged": 1,
+            "wrong_flagged": 0,
+            "silent_errors": 0,
+            "transform_checks": 1,
+            "transform_correct": 1,
+            "details": [
+              {
+                "column": "uuid",
+                "proposed": "event_id",
+                "truth": "event_id",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.798,
+                "transform_ok": null
+              },
+              {
+                "column": "account.id",
+                "proposed": "customer_ref",
+                "truth": "customer_ref",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.933,
+                "transform_ok": null
+              },
+              {
+                "column": "kind",
+                "proposed": "event_type",
+                "truth": "event_type",
+                "correct": true,
+                "flagged": true,
+                "confidence": 0.429,
+                "transform_ok": null
+              },
+              {
+                "column": "ts",
+                "proposed": "occurred_at",
+                "truth": "occurred_at",
+                "correct": true,
+                "flagged": false,
+                "confidence": 1.0,
+                "transform_ok": true
+              },
+              {
+                "column": "qty",
+                "proposed": "quantity",
+                "truth": "quantity",
+                "correct": true,
+                "flagged": false,
+                "confidence": 0.955,
+                "transform_ok": null
+              }
+            ],
+            "mapper_mode": "heuristic",
+            "fallback_reason": null
+          }
+        }
+      },
+      "execution": {
+        "crm": {
+          "records": 63,
+          "loaded": 49,
+          "quarantined": 14,
+          "exception_rate": 0.2222
+        },
+        "billing": {
+          "records": 177,
+          "loaded": 135,
+          "quarantined": 42,
+          "exception_rate": 0.2373
+        },
+        "usage": {
+          "records": 89,
+          "loaded": 69,
+          "quarantined": 20,
+          "exception_rate": 0.2247
+        }
+      },
+      "validation": {
+        "defects": 31,
+        "caught_exact_rule": 31,
+        "caught_any": 31,
+        "coverage": 1.0,
+        "coverage_any": 1.0,
+        "by_type": {
+          "bad_date_format": {
+            "total": 3,
+            "exact": 3,
+            "any": 3
+          },
+          "dates_swapped": {
+            "total": 2,
+            "exact": 2,
+            "any": 2
+          },
+          "duplicate_conflict": {
+            "total": 1,
+            "exact": 1,
+            "any": 1
+          },
+          "duplicate_exact": {
+            "total": 2,
+            "exact": 2,
+            "any": 2
+          },
+          "future_date": {
+            "total": 1,
+            "exact": 1,
+            "any": 1
+          },
+          "invalid_country": {
+            "total": 2,
+            "exact": 2,
+            "any": 2
+          },
+          "invalid_currency": {
+            "total": 2,
+            "exact": 2,
+            "any": 2
+          },
+          "invalid_email": {
+            "total": 2,
+            "exact": 2,
+            "any": 2
+          },
+          "missing_required": {
+            "total": 4,
+            "exact": 4,
+            "any": 4
+          },
+          "negative_amount": {
+            "total": 2,
+            "exact": 2,
+            "any": 2
+          },
+          "negative_quantity": {
+            "total": 2,
+            "exact": 2,
+            "any": 2
+          },
+          "orphan_reference": {
+            "total": 3,
+            "exact": 3,
+            "any": 3
+          },
+          "plan_violation": {
+            "total": 3,
+            "exact": 3,
+            "any": 3
+          },
+          "unparseable_amount": {
+            "total": 2,
+            "exact": 2,
+            "any": 2
+          }
+        },
+        "exceptions_on_unlabelled_rows": {
+          "REFERENTIAL_ORPHAN": 45
+        },
+        "after_reprocess": {
+          "caught_exact_rule": 31,
+          "coverage": 1.0,
+          "coverage_any": 1.0
+        }
+      },
+      "correction": {
+        "quarantined_before": 76,
+        "quarantined_after": 46,
+        "fixes_applied": 11,
+        "rounds": 2,
+        "correction_rate": 0.3947,
+        "manual_root_rows": 20,
+        "cascaded_rows": 26,
+        "remaining_by_rule": {
+          "REFERENTIAL_ORPHAN": 29,
+          "INVOICE_AMOUNT_NON_NEGATIVE": 2,
+          "TRANSFORM_FAILED": 4,
+          "REQUIRED_MISSING": 4,
+          "CUSTOMER_CREATED_NOT_IN_FUTURE": 1,
+          "DUPLICATE_CONFLICT": 1,
+          "USAGE_QUANTITY_POSITIVE": 2,
+          "USAGE_PLAN_ALLOWS_API": 3
+        }
+      },
+      "onboarding": {
+        "wall_clock_s": 1.01,
+        "time_to_first_load_s": 0.7,
+        "mapping_decisions": 3,
+        "fixes_reviewed": 11,
+        "manual_exceptions_left": 20,
+        "est_reviewer_minutes": 65.8
+      },
+      "loaded": {
+        "customer": 54,
+        "invoice": 152,
+        "usage_event": 75
       },
       "llm": []
     }
@@ -1817,11 +2234,11 @@
         "columns": 10,
         "correct": 10,
         "accuracy": 1.0,
-        "flagged": 3,
+        "flagged": 2,
         "silent_errors": 0
       },
       "recovery": {
-        "decisions": 3,
+        "decisions": 2,
         "approved_v2": true,
         "executed": true,
         "note": "country is no longer delivered: v2 can only run with country unmapped (forced approval); affected records go to the exception queue until the customer restores the column",

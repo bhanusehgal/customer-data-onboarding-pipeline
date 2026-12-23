@@ -49,3 +49,18 @@ rules:
     check: "created_at <= now()"
     severity: error
     fix: {note: "Creation date is in the future; likely a day/month swap or a typo. Confirm with the source system."}
+
+  # --- Change request CR-1 -------------------------------------------------
+  - id: USAGE_PLAN_ALLOWS_API
+    entity: usage_event
+    description: Starter-plan customers have no API access, so usage from them points to a provisioning error.
+    check: "count_related('customer', contract_tier='starter') == 0"
+    severity: error
+    fix: {note: "Confirm the customer's plan with the account team; either upgrade the plan in the CRM or drop the events."}
+
+  - id: USAGE_QUANTITY_POSITIVE
+    entity: usage_event
+    description: Usage quantity must be at least 1.
+    when: "quantity is not None"
+    check: "quantity >= 1"
+    severity: error

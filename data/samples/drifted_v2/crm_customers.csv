@@ -1,64 +1,64 @@
-Cust #,Acct Name,Email Address,Phone No,Vertical,Created,Acct Status,Owner Rep,Notes,Plan Tier
-CUST-00001,Blue Sun LLC,billing@bluesunllc.com,(481) 450-4657,Healthcare,1677456000,Active,Maria Sato,,enterprise
-CUST-00002,Gekko BV,billing@gekkobv.com,(632) 232-1488,Retail,1650758400,Active,Jane Rossi,,enterprise
-CUST-00003,Massive Dynamic Inc,billing@massivedynamicinc.com,9338659928,Insurance,1581465600,Active,Lucas Doe,,enterprise
-CUST-00004,Soylent Inc,billing@soylentinc.com,+16325485552,Healthcare,1669766400,Active,Sofia Patel,VIP,growth
-CUST-00005,Umbrella LLC,billing@umbrellallc.com,+15675525333,Fintech,1563408000,Active,Tom Martin,,enterprise
-CUST-00006,Umbrella Corp,billing@umbrellacorp.com,+15008436925,Logistics,1643932800,Active,Lucas Berg,call before invoicing,starter
-CUST-00007,Virtucon Ltd,billing@virtuconltd.com,+14383037227,SaaS,1560384000,Active,Jane Rossi,migrated 2022,growth
-CUST-00008,Wayne Group,billing@waynegroup.com,+18864732169,Healthcare,1583366400,Active,Li Haddad,VIP,starter
-CUST-00009,Wayne SA,billing@waynesa.com,(855) 904-4598,Manufacturing,1593993600,Churned,Omar Nguyen,migrated 2022,starter
-CUST-00010,Vandelay Inc,billing@vandelayinc.com,4742674456,Manufacturing,1617235200,Active,Raj Rossi,,growth
-CUST-00011,Gringotts SA,billing@gringottssa.com,+13424529830,SaaS,1593129600,Active,Sofia Nguyen,see SF case,growth
-CUST-00012,Krusty Partners,billing@krustypartners.com,4243419348,Energy,1610323200,Active,Kenji Wei,call before invoicing,starter
-CUST-00013,Dunder LLC,billing at dunderllc.com,3638967916,Retail,1657324800,Active,Anna Sato,,enterprise
-CUST-00014,Oscorp BV,billing@oscorpbv.com,(211) 896-2876,SaaS,1644192000,Churned,Sofia Berg,,growth
-CUST-00015,Umbrella Holdings,billing@umbrellaholdings.com,(664) 203-5315,Healthcare,1574208000,Active,Tom Haddad,call before invoicing,starter
-CUST-00016,Dunder Holdings,billing@dunderholdings.com,4033567126,Healthcare,1654041600,Active,Li Khan,,enterprise
-CUST-00017,Ollivander Inc,billing@ollivanderinc.com,7002192832,Manufacturing,1603584000,Churned,Omar Garcia,call before invoicing,growth
-CUST-00018,Vandelay Partners,billing@vandelaypartners.com,+19496972133,Healthcare,1561420800,Active,Jane Garcia,renewal Q3,growth
-CUST-00019,Black Mesa GmbH,billing@blackmesagmbh.com,+18216334470,Logistics,1639612800,Active,Lucas Haddad,migrated 2022,growth
-CUST-00020,Virtucon Group,,+16623235061,Logistics,1637798400,Active,Chloe Patel,renewal Q3,starter
-CUST-00021,Nakatomi BV,billing@nakatomibv.com,+14252072163,Fintech,1650412800,Active,Tom Garcia,,starter
-CUST-00022,Dunder Group,,4434858953,Logistics,1637193600,Active,Omar Haddad,call before invoicing,enterprise
-CUST-00023,Ollivander Partners,billing@ollivanderpartners.com,+14486847669,Logistics,1629936000,Active,Lucas Nguyen,see SF case,enterprise
-CUST-00024,Monarch Group,billing@monarchgroup.com,(678) 946-1887,Retail,1618963200,Active,Kenji Martin,call before invoicing,enterprise
-CUST-00025,Cyberdyne LLC,billing@cyberdynellc.com,3947498350,Healthcare,1580169600,Active,Sofia Doe,see SF case,growth
-CUST-00026,Oscorp Ltd,billing@oscorpltd.com,(763) 300-1828,Fintech,1624665600,Prospect,Omar Rossi,see SF case,starter
-CUST-00027,Wayne Corp,billing@waynecorp.com,4186101960,Healthcare,1631404800,Active,Kenji Nguyen,renewal Q3,growth
-CUST-00028,Soylent SA,billing@soylentsa.com,(913) 948-8973,Healthcare,1621123200,Active,Fatima Wei,,starter
-CUST-00029,Globex Partners,billing@globexpartners.com,+19655211936,Fintech,1557014400,Active,Maria Nguyen,renewal Q3,enterprise
-CUST-00030,Ollivander BV,billing@ollivanderbv.com,7202824044,Retail,1556323200,Active,Sofia Martin,,enterprise
-CUST-00031,Dunder Ltd,billing@dunderltd.com,(783) 452-1651,Retail,1567468800,Active,Tom Sato,call before invoicing,enterprise
-CUST-00032,Cyberdyne Holdings,billing@cyberdyneholdings.com,(933) 521-4910,SaaS,1664755200,Active,Sofia Patel,,enterprise
-CUST-00033,Blue Sun Holdings,billing@bluesunholdings.com,+19692741152,Energy,1602201600,Active,Tom Sato,,enterprise
-CUST-00034,Black Mesa Ltd,billing@blackmesaltd.com,3355572127,Logistics,1593216000,Active,Li Rossi,,starter
-CUST-00035,Duff Holdings,billing@duffholdings.com,+18697411128,SaaS,1689033600,Prospect,Sofia Garcia,,starter
-CUST-00036,Krusty GmbH,billing@krustygmbh.com,(309) 960-3546,SaaS,1566691200,Active,Raj Nguyen,renewal Q3,starter
-CUST-00037,Duff Group,billing@duffgroup.com,+18494709280,Energy,1667865600,Active,Chloe Wei,call before invoicing,starter
-CUST-00038,Initech Corp,billing@initechcorp.com,+12035413143,SaaS,1554076800,Active,Fatima Wei,renewal Q3,growth
-CUST-00039,Black Mesa Corp,billing@blackmesacorp.com,3142773442,Fintech,1547942400,Churned,Omar Garcia,,enterprise
-CUST-00040,Monarch GmbH,billing@monarchgmbh.com,5732406862,Logistics,1600819200,Active,Fatima Haddad,renewal Q3,enterprise
-CUST-00041,Umbrella Group,billing@umbrellagroup.com,+16168353532,Logistics,1701043200,Churned,Maria Sato,see SF case,starter
-CUST-00042,Krusty Corp,billing@krustycorp.com,(954) 540-7745,Logistics,1578009600,Active,Sofia Wei,call before invoicing,enterprise
-CUST-00043,Dunder Inc,billing@dunderinc.com,(404) 671-6728,SaaS,1585612800,Churned,Maria Silva,migrated 2022,starter
-CUST-00044,Gringotts Group,billing@gringottsgroup.com,+12719915573,Manufacturing,1699228800,Active,Tom Doe,see SF case,growth
-CUST-00045,Virtucon BV,billing@virtuconbv.com,(318) 467-3925,SaaS,1551139200,Active,Fatima Garcia,see SF case,enterprise
-CUST-00046,Gekko Group,billing@gekkogroup.com,+17233187311,Logistics,1653523200,Active,Jane Wei,see SF case,enterprise
-CUST-00047,Monarch Inc,billing@monarchinc.com,+17519034228,Manufacturing,1688947200,Active,Anna Doe,migrated 2022,enterprise
-CUST-00048,Ollivander Group,billing@ollivandergroup.com,(879) 327-5920,SaaS,1601769600,Active,Jane Rossi,,growth
-CUST-00049,Gringotts Holdings,billing@gringottsholdings.com,(396) 630-7211,Healthcare,1568764800,Active,Li Martin,,growth
-CUST-00050,Gringotts BV,billing@gringottsbv.com,(493) 415-8043,Manufacturing,1600041600,Active,Fatima Wei,VIP,growth
-CUST-00051,Aperture SA,billing@aperturesa.com,2864909445,Manufacturing,1662854400,Active,Chloe Berg,see SF case,starter
-CUST-00052,Virtucon Holdings,billing at virtuconholdings.com,(403) 350-1400,Fintech,1688947200,Active,Lucas Nguyen,see SF case,growth
-CUST-00053,Massive Dynamic LLC,billing@massivedynamicllc.com,+18447894185,Insurance,1619568000,Active,Omar Nguyen,call before invoicing,starter
-CUST-00054,Stark Inc,billing@starkinc.com,(635) 424-3881,Energy,1684022400,Active,Raj Haddad,see SF case,starter
-CUST-00055,Ollivander LLC,billing@ollivanderllc.com,+16758839702,Manufacturing,1569888000,Prospect,Chloe Nguyen,,growth
-CUST-00056,Massive Dynamic BV,,+17616563607,Energy,1693267200,Active,Jane Khan,call before invoicing,starter
-CUST-00057,Bluth Holdings,billing@bluthholdings.com,8414445499,Energy,1632009600,Active,Anna Garcia,,growth
-CUST-00058,Vandelay Holdings,billing@vandelayholdings.com,(753) 282-3267,Healthcare,1602806400,Active,Fatima Wei,VIP,enterprise
-CUST-00059,Stark Ltd,billing@starkltd.com,+16175389890,Energy,1619654400,Active,Li Wei,,starter
-CUST-00060,Bluth Corp,billing@bluthcorp.com,(798) 912-1320,Insurance,1682467200,Active,Chloe Silva,call before invoicing,growth
-CUST-00018,Vandelay Partners,billing@vandelaypartners.com,+19496972133,Healthcare,1561420800,Active,Jane Garcia,renewal Q3,growth
-CUST-00048,Ollivander Group,billing@ollivandergroup.com,(879) 327-5920,SaaS,1601769600,Active,Jane Rossi,,growth
-CUST-00039,Black Mesa Corp (old),billing@blackmesacorp.com,3142773442,Fintech,1547942400,Churned,Omar Garcia,,enterprise
+Cust #,Acct Name,Email Address,Phone No,Vertical,Created,Acct Status,Plan Tier,Owner Rep,Notes
+CUST-00001,Blue Sun LLC,billing@bluesunllc.com,(481) 450-4657,Healthcare,1677456000,Active,Enterprise,Maria Sato,
+CUST-00002,Gekko BV,billing@gekkobv.com,(632) 232-1488,Retail,1650758400,Active,Enterprise,Jane Rossi,
+CUST-00003,Massive Dynamic Inc,billing@massivedynamicinc.com,9338659928,Insurance,1581465600,Active,Enterprise,Lucas Doe,
+CUST-00004,Soylent Inc,billing@soylentinc.com,+16325485552,Healthcare,1669766400,Active,Growth,Sofia Patel,VIP
+CUST-00005,Umbrella LLC,billing@umbrellallc.com,+15675525333,Fintech,1563408000,Active,Enterprise,Tom Martin,
+CUST-00006,Umbrella Corp,billing@umbrellacorp.com,+15008436925,Logistics,1643932800,Active,Starter,Lucas Berg,call before invoicing
+CUST-00007,Virtucon Ltd,billing@virtuconltd.com,+14383037227,SaaS,1560384000,Active,Growth,Jane Rossi,migrated 2022
+CUST-00008,Wayne Group,billing@waynegroup.com,+18864732169,Healthcare,1583366400,Active,Starter,Li Haddad,VIP
+CUST-00009,Wayne SA,billing@waynesa.com,(855) 904-4598,Manufacturing,1593993600,Churned,Starter,Omar Nguyen,migrated 2022
+CUST-00010,Vandelay Inc,billing@vandelayinc.com,4742674456,Manufacturing,1617235200,Active,Growth,Raj Rossi,
+CUST-00011,Gringotts SA,billing@gringottssa.com,+13424529830,SaaS,1593129600,Active,Growth,Sofia Nguyen,see SF case
+CUST-00012,Krusty Partners,billing@krustypartners.com,4243419348,Energy,1610323200,Active,Starter,Kenji Wei,call before invoicing
+CUST-00013,Dunder LLC,billing at dunderllc.com,3638967916,Retail,1657324800,Active,Enterprise,Anna Sato,
+CUST-00014,Oscorp BV,billing@oscorpbv.com,(211) 896-2876,SaaS,1644192000,Churned,Growth,Sofia Berg,
+CUST-00015,Umbrella Holdings,billing@umbrellaholdings.com,(664) 203-5315,Healthcare,1574208000,Active,Starter,Tom Haddad,call before invoicing
+CUST-00016,Dunder Holdings,billing@dunderholdings.com,4033567126,Healthcare,1654041600,Active,Enterprise,Li Khan,
+CUST-00017,Ollivander Inc,billing@ollivanderinc.com,7002192832,Manufacturing,1603584000,Churned,Growth,Omar Garcia,call before invoicing
+CUST-00018,Vandelay Partners,billing@vandelaypartners.com,+19496972133,Healthcare,1561420800,Active,Growth,Jane Garcia,renewal Q3
+CUST-00019,Black Mesa GmbH,billing@blackmesagmbh.com,+18216334470,Logistics,1639612800,Active,Growth,Lucas Haddad,migrated 2022
+CUST-00020,Virtucon Group,,+16623235061,Logistics,1637798400,Active,Starter,Chloe Patel,renewal Q3
+CUST-00021,Nakatomi BV,billing@nakatomibv.com,+14252072163,Fintech,1650412800,Active,Starter,Tom Garcia,
+CUST-00022,Dunder Group,,4434858953,Logistics,1637193600,Active,Enterprise,Omar Haddad,call before invoicing
+CUST-00023,Ollivander Partners,billing@ollivanderpartners.com,+14486847669,Logistics,1629936000,Active,Enterprise,Lucas Nguyen,see SF case
+CUST-00024,Monarch Group,billing@monarchgroup.com,(678) 946-1887,Retail,1618963200,Active,Enterprise,Kenji Martin,call before invoicing
+CUST-00025,Cyberdyne LLC,billing@cyberdynellc.com,3947498350,Healthcare,1580169600,Active,Growth,Sofia Doe,see SF case
+CUST-00026,Oscorp Ltd,billing@oscorpltd.com,(763) 300-1828,Fintech,1624665600,Prospect,Starter,Omar Rossi,see SF case
+CUST-00027,Wayne Corp,billing@waynecorp.com,4186101960,Healthcare,1631404800,Active,Growth,Kenji Nguyen,renewal Q3
+CUST-00028,Soylent SA,billing@soylentsa.com,(913) 948-8973,Healthcare,1621123200,Active,Starter,Fatima Wei,
+CUST-00029,Globex Partners,billing@globexpartners.com,+19655211936,Fintech,1557014400,Active,Enterprise,Maria Nguyen,renewal Q3
+CUST-00030,Ollivander BV,billing@ollivanderbv.com,7202824044,Retail,1556323200,Active,Enterprise,Sofia Martin,
+CUST-00031,Dunder Ltd,billing@dunderltd.com,(783) 452-1651,Retail,1567468800,Active,Enterprise,Tom Sato,call before invoicing
+CUST-00032,Cyberdyne Holdings,billing@cyberdyneholdings.com,(933) 521-4910,SaaS,1664755200,Active,Enterprise,Sofia Patel,
+CUST-00033,Blue Sun Holdings,billing@bluesunholdings.com,+19692741152,Energy,1602201600,Active,Enterprise,Tom Sato,
+CUST-00034,Black Mesa Ltd,billing@blackmesaltd.com,3355572127,Logistics,1593216000,Active,Starter,Li Rossi,
+CUST-00035,Duff Holdings,billing@duffholdings.com,+18697411128,SaaS,1689033600,Prospect,Starter,Sofia Garcia,
+CUST-00036,Krusty GmbH,billing@krustygmbh.com,(309) 960-3546,SaaS,1566691200,Active,Starter,Raj Nguyen,renewal Q3
+CUST-00037,Duff Group,billing@duffgroup.com,+18494709280,Energy,1667865600,Active,Starter,Chloe Wei,call before invoicing
+CUST-00038,Initech Corp,billing@initechcorp.com,+12035413143,SaaS,1554076800,Active,Growth,Fatima Wei,renewal Q3
+CUST-00039,Black Mesa Corp,billing@blackmesacorp.com,3142773442,Fintech,1547942400,Churned,Enterprise,Omar Garcia,
+CUST-00040,Monarch GmbH,billing@monarchgmbh.com,5732406862,Logistics,1600819200,Active,Enterprise,Fatima Haddad,renewal Q3
+CUST-00041,Umbrella Group,billing@umbrellagroup.com,+16168353532,Logistics,1701043200,Churned,Starter,Maria Sato,see SF case
+CUST-00042,Krusty Corp,billing@krustycorp.com,(954) 540-7745,Logistics,1578009600,Active,Enterprise,Sofia Wei,call before invoicing
+CUST-00043,Dunder Inc,billing@dunderinc.com,(404) 671-6728,SaaS,1585612800,Churned,Starter,Maria Silva,migrated 2022
+CUST-00044,Gringotts Group,billing@gringottsgroup.com,+12719915573,Manufacturing,1699228800,Active,Growth,Tom Doe,see SF case
+CUST-00045,Virtucon BV,billing@virtuconbv.com,(318) 467-3925,SaaS,1551139200,Active,Enterprise,Fatima Garcia,see SF case
+CUST-00046,Gekko Group,billing@gekkogroup.com,+17233187311,Logistics,1653523200,Active,Enterprise,Jane Wei,see SF case
+CUST-00047,Monarch Inc,billing@monarchinc.com,+17519034228,Manufacturing,1688947200,Active,Enterprise,Anna Doe,migrated 2022
+CUST-00048,Ollivander Group,billing@ollivandergroup.com,(879) 327-5920,SaaS,1601769600,Active,Growth,Jane Rossi,
+CUST-00049,Gringotts Holdings,billing@gringottsholdings.com,(396) 630-7211,Healthcare,1568764800,Active,Growth,Li Martin,
+CUST-00050,Gringotts BV,billing@gringottsbv.com,(493) 415-8043,Manufacturing,1600041600,Active,Growth,Fatima Wei,VIP
+CUST-00051,Aperture SA,billing@aperturesa.com,2864909445,Manufacturing,1662854400,Active,Starter,Chloe Berg,see SF case
+CUST-00052,Virtucon Holdings,billing at virtuconholdings.com,(403) 350-1400,Fintech,1688947200,Active,Growth,Lucas Nguyen,see SF case
+CUST-00053,Massive Dynamic LLC,billing@massivedynamicllc.com,+18447894185,Insurance,1619568000,Active,Starter,Omar Nguyen,call before invoicing
+CUST-00054,Stark Inc,billing@starkinc.com,(635) 424-3881,Energy,1684022400,Active,Starter,Raj Haddad,see SF case
+CUST-00055,Ollivander LLC,billing@ollivanderllc.com,+16758839702,Manufacturing,1569888000,Prospect,Growth,Chloe Nguyen,
+CUST-00056,Massive Dynamic BV,,+17616563607,Energy,1693267200,Active,Starter,Jane Khan,call before invoicing
+CUST-00057,Bluth Holdings,billing@bluthholdings.com,8414445499,Energy,1632009600,Active,Growth,Anna Garcia,
+CUST-00058,Vandelay Holdings,billing@vandelayholdings.com,(753) 282-3267,Healthcare,1602806400,Active,Enterprise,Fatima Wei,VIP
+CUST-00059,Stark Ltd,billing@starkltd.com,+16175389890,Energy,1619654400,Active,Starter,Li Wei,
+CUST-00060,Bluth Corp,billing@bluthcorp.com,(798) 912-1320,Insurance,1682467200,Active,Growth,Chloe Silva,call before invoicing
+CUST-00018,Vandelay Partners,billing@vandelaypartners.com,+19496972133,Healthcare,1561420800,Active,Growth,Jane Garcia,renewal Q3
+CUST-00048,Ollivander Group,billing@ollivandergroup.com,(879) 327-5920,SaaS,1601769600,Active,Growth,Jane Rossi,
+CUST-00039,Black Mesa Corp (old),billing@blackmesacorp.com,3142773442,Fintech,1547942400,Churned,Enterprise,Omar Garcia,

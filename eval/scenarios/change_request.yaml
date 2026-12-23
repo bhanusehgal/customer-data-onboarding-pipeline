@@ -1,0 +1,46 @@
+name: change_request
+description: >
+  Mid-project change request CR-1. The customer adds product usage events as a
+  fourth source (JSON Lines, millisecond timestamps, nested account object), and the
+  CRM export gains a "Plan Tier" column that feeds the new canonical field
+  customer.contract_tier. Usage from starter-plan customers must be rejected.
+seed: 42
+sources:
+  crm:
+    format: csv
+    headers:
+      source_customer_id: "Cust #"
+      legal_name: "Acct Name"
+      email: "E-mail Addr"
+      phone: "Phone No"
+      country: "Ctry"
+      industry: "Vertical"
+      created_at: "Created"
+      status: "Acct Status"
+      contract_tier: "Plan Tier"
+    extras: {"Owner Rep": person, "Notes": note}
+    options: {id_format: "CUST-{n:05d}", date_format: "%m/%d/%Y", alt_date_format: "%d.%m.%Y", status_style: words, country_style: mixed}
+  billing:
+    format: json
+    headers:
+      invoice_id: "id"
+      customer_ref: "customer.ref"
+      amount_cents: "amt"
+      currency: "ccy"
+      issued_at: "inv_dt"
+      due_at: "due"
+      status: "state"
+    extras: {"memo": note}
+    options: {customer_ref_format: "{n}", amount_style: major_string, issued_style: epoch, due_style: iso}
+  usage:
+    format: jsonl
+    headers:
+      event_id: "uuid"
+      customer_ref: "account.id"
+      event_type: "kind"
+      occurred_at: "ts"
+      quantity: "qty"
+    options: {customer_ref_format: "CUST-{n:05d}"}
+expected_transforms:
+  usage:
+    ts: {name: parse_epoch, args: {unit: ms}}
