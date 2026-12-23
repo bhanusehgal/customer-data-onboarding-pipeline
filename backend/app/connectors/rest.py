@@ -58,10 +58,10 @@ def pull_paginated(options: dict[str, Any], client_factory: ClientFactory, on_re
                     raise ConnectorError(f"Billing API returned HTTP {resp.status_code}: {resp.text[:200]}")
                 return resp.json()
 
-            def before_sleep(rs) -> None:
+            def before_sleep(rs, p: Any = page) -> None:
                 stats["retries"] += 1
                 exc = rs.outcome.exception()
-                log.warning("rest_retry", attempt=rs.attempt_number, error=str(exc), page=page)
+                log.warning("rest_retry", attempt=rs.attempt_number, error=str(exc), page=p)
                 if on_retry:
                     on_retry(rs.attempt_number, str(exc))
 

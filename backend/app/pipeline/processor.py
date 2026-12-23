@@ -120,10 +120,11 @@ class Processor:
                 issues.append(id_issue)
         rec.customer_id = customer_id
 
-        errored_fields = {i.field for i in issues if i.severity == "error" and i.field}
-        if not errored_fields & {"customer_ref"}:
-            issues += [i for i in check_business(cand, self.entity, self.rules, {"count_related": self._count_related(customer_id)})
-                       if not (i.field and i.field in errored_fields)]
+        # Business rules always run, so a reviewer sees every problem with a record at once;
+        # rules on fields that already failed a type/transform check are skipped.
+        errored_fields = {i.field for i in issues if i.severity == "error" and i.field} - {"customer_ref"}
+        issues += [i for i in check_business(cand, self.entity, self.rules, {"count_related": self._count_related(customer_id)})
+                   if not (i.field and i.field in errored_fields)]
         return issues, customer_id
 
     def load(self, rec: StagedRecord, customer_id: str | None, warnings: list[Issue]) -> str:

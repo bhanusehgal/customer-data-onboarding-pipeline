@@ -8,12 +8,12 @@ from collections import Counter
 from typing import Any
 
 from app.transforms.patterns import (
+    COUNTRY_ALIASES,
     CURRENCY_RE,
     EMAIL_RE,
     INT_RE,
     ISO_COUNTRIES,
     ISO_CURRENCIES,
-    COUNTRY_ALIASES,
     PREFIXED_ID_RE,
     as_text,
     date_format_scores,
@@ -38,9 +38,9 @@ def _type_scores(vals: list[Any]) -> tuple[dict[str, float], list[dict[str, Any]
         "epoch": sum(is_epoch(v) is not None for v in vals) / n,
         "datetime": date_scores[0]["match"] if date_scores else 0.0,
         "phone": sum(looks_like_phone(t) for t in texts) / n,
-        "integer": sum((isinstance(v, int) and not isinstance(v, bool)) or bool(INT_RE.match(t)) for v, t in zip(vals, texts)) / n,
+        "integer": sum((isinstance(v, int) and not isinstance(v, bool)) or bool(INT_RE.match(t)) for v, t in zip(vals, texts, strict=False)) / n,
         "decimal": sum(looks_like_decimal(v) for v in vals) / n,
-        "boolean": sum(isinstance(v, bool) or t.lower() in BOOL_VALUES for v, t in zip(vals, texts)) / n,
+        "boolean": sum(isinstance(v, bool) or t.lower() in BOOL_VALUES for v, t in zip(vals, texts, strict=False)) / n,
         "string": 1.0,
     }
     # an all-integer column of 1s and 0s is boolean-ish, but integers come first

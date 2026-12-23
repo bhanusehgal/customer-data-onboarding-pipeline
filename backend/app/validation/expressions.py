@@ -71,7 +71,7 @@ def evaluate(tree: ast.Expression, names: dict[str, Any], funcs: dict[str, Calla
             return (not val) if isinstance(node.op, ast.Not) else -val
         if isinstance(node, ast.Compare):
             left = ev(node.left)
-            for op, comp in zip(node.ops, node.comparators):
+            for op, comp in zip(node.ops, node.comparators, strict=False):
                 right = ev(comp)
                 if not _CMP[type(op)](left, right):
                     return False
