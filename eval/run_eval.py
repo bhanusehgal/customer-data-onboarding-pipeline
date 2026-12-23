@@ -398,6 +398,7 @@ def main() -> None:
     ap.add_argument("--scenarios", default="baseline,abbreviated,non_english,ambiguous")
     ap.add_argument("--no-drift", action="store_true")
     ap.add_argument("--quick", action="store_true", help="single scenario smoke run (CI)")
+    ap.add_argument("--archive", action="store_true", help="also keep a timestamped copy of the report")
     args = ap.parse_args()
     modes = [m.strip() for m in args.modes.split(",") if m.strip()]
     scenarios = ["baseline"] if args.quick else [s.strip() for s in args.scenarios.split(",") if s.strip()]
@@ -423,7 +424,8 @@ def main() -> None:
         stamp = datetime.now(UTC).strftime("%Y%m%d-%H%M%S")
         (REPORTS / "latest.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
         (REPORTS / "latest.md").write_text(to_markdown(report), encoding="utf-8")
-        (REPORTS / f"{stamp}-{'-'.join(modes)}.md").write_text(to_markdown(report), encoding="utf-8")
+        if args.archive:
+            (REPORTS / f"{stamp}-{'-'.join(modes)}.md").write_text(to_markdown(report), encoding="utf-8")
         print(f"report -> {REPORTS / 'latest.md'}")
     else:
         ok = all(r["validation"]["coverage"] >= 0.9 and r["mapping"]["total"]["accuracy"] >= 0.9 for r in report["scenarios"])
